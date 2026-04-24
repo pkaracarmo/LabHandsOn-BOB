@@ -1,10 +1,15 @@
 # 🎭 LAB 2: El Poder de los Modos
 
+> **📖 IMPORTANTE:** Para una mejor experiencia de lectura, activa el **Markdown Preview**:
+> - Presiona `Cmd + Shift + V` (Mac) o `Ctrl + Shift + V` (Windows/Linux)
+> - O haz clic derecho en este archivo y selecciona "Open Preview"
+> - Esto te permitirá ver las imágenes, diagramas y formato correctamente
+
 ![Modos Banner](../assets/lab2-modos.png)
 
 **Duración:** 12 minutos  
 **Dificultad:** ⭐⭐ Intermedio  
-**Modos de Bob:** Code (💻), Plan (📋), Code Reviewer (👁️)
+**Modos de Bob:** Code (💻), Plan (📋), Ask (❓)
 
 ## 🎯 Objetivos de Aprendizaje
 
@@ -13,28 +18,32 @@ Al finalizar este laboratorio, serás capaz de:
 - ✅ Cambiar entre diferentes modos según la tarea
 - ✅ Usar Code Mode para implementar funcionalidades
 - ✅ Usar Plan Mode para diseñar soluciones
-- ✅ Usar Code Reviewer para revisar código
+- ✅ Usar Ask Mode para entender código existente
 - ✅ Comparar Bob con otras herramientas de IA
 
-## 🤔 ¿Qué son los Modos de Bob?
+## 🎭 Los Modos de Bob - Tu Equipo de Expertos
 
-Los **modos** son "personalidades especializadas" de Bob, cada una optimizada para un tipo específico de tarea. Es como tener múltiples expertos en tu equipo:
+Imagina que Bob es como tener 5 expertos diferentes en tu equipo:
 
-| Modo | Icono | Especialidad | Cuándo Usarlo |
-|------|-------|--------------|---------------|
-| **Code** | 💻 | Escribir y modificar código | Implementar features, refactorizar |
-| **Plan** | 📋 | Diseño y arquitectura | Planificar soluciones, diseñar sistemas |
-| **Ask** | ❓ | Análisis y comprensión | Entender código, documentar |
-| **Code Reviewer** | 👁️ | Revisión de código | Code reviews, detectar problemas |
-| **Advance** | 🚀 | Tareas complejas con MCP | Integraciones, automatizaciones |
+```mermaid
+graph LR
+    A[Tu Tarea] --> B{¿Qué necesitas?}
+    B -->|Entender código| C[❓ Ask Mode]
+    B -->|Diseñar solución| D[📋 Plan Mode]
+    B -->|Escribir código| E[💻 Code Mode]
+    B -->|Delegar tareas| F[🎯 Orchestrator]
+    B -->|Herramientas externas| G[🚀 Advance Mode]
+```
 
-### 🏆 ¿Por Qué Esto es Único?
+| Modo | Cuándo Usarlo | Ejemplo |
+|------|---------------|---------|
+| ❓ **Ask** | Necesitas entender algo | "¿Cómo funciona este módulo?" |
+| 📋 **Plan** | Necesitas diseñar | "Diseña un sistema de pagos" |
+| 💻 **Code** | Necesitas implementar | "Crea el modelo User" |
+| 🎯 **Orchestrator** | Tareas complejas multi-paso | "Implementa todo el sistema de pagos" |
+| 🚀 **Advance** | Necesitas herramientas externas | "Busca precios en la web" |
 
-**Ninguna otra herramienta de IA tiene esto:**
-- ❌ **GitHub Copilot:** Un solo modo, siempre sugiere código
-- ❌ **Cursor:** Modo chat genérico, sin especialización
-- ❌ **Claude Code:** Buen contexto pero sin modos especializados
-- ✅ **Bob:** Múltiples modos especializados + personalizables
+**Regla de oro:** Cambia de modo según lo que necesites hacer, no uses un solo modo para todo.
 
 ## 🚀 Ejercicio Práctico
 
@@ -47,9 +56,8 @@ Vamos a implementar un sistema de carrito de compras en nuestra API de e-commerc
 Primero, vamos a usar **Plan Mode** para diseñar la arquitectura de nuestro carrito de compras.
 
 **1. Cambia a Plan Mode:**
-```
-Cmd/Ctrl + Shift + P → Bob: Switch Mode → 📋 Plan Mode
-```
+
+Haz clic en el selector de modos de Bob ubicado en la parte superior derecha de la ventana y selecciona **📋 Plan Mode**.
 
 ![Activar Plan Mode](../assets/lab2-plan-mode.png)
 
@@ -93,9 +101,8 @@ Plan Mode te dará un plan detallado con:
 Ahora que tenemos el plan, vamos a implementarlo usando **Code Mode**.
 
 **1. Cambia a Code Mode:**
-```
-Cmd/Ctrl + Shift + P → Bob: Switch Mode → 💻 Code Mode
-```
+
+Haz clic en el selector de modos de Bob ubicado en la parte superior derecha de la ventana y selecciona **💻 Code Mode**.
 
 **2. Pídele a Bob que implemente el modelo:**
 
@@ -148,91 +155,177 @@ Todas las rutas deben requerir autenticación.
 
 ![Code Mode Implementation](../assets/lab2-code-implementation.png)
 
-### Paso 3: Code Reviewer - Revisar el Código
+### Paso 3: Ask Mode - Entender el Código
 
-Ahora que tenemos el código implementado, vamos a usar **Code Reviewer Mode** para revisarlo.
+Ahora que tenemos el código implementado, vamos a usar **Ask Mode** para entender mejor cómo funciona.
 
-**1. Cambia a Code Reviewer Mode:**
+**1. Cambia a Ask Mode:**
+
+Haz clic en el selector de modos de Bob ubicado en la parte superior derecha de la ventana y selecciona **❓ Ask Mode**.
+
+**2. Haz preguntas sobre el código:**
+
 ```
-Cmd/Ctrl + Shift + P → Bob: Switch Mode → 👁️ Code Reviewer
-```
+Explícame cómo funciona el método calculateTotal() en el modelo Cart.
 
-**2. Pide una revisión completa:**
+¿Qué validaciones de seguridad tiene el controlador addToCart?
 
-```
-Revisa el código del carrito de compras que acabamos de implementar.
-
-Analiza:
-1. Seguridad (validaciones, autenticación, inyección)
-2. Performance (queries N+1, índices)
-3. Manejo de errores
-4. Mejores prácticas
-5. Posibles bugs
-
-Archivos a revisar:
-- src/models/Cart.js
-- src/controllers/cartController.js
-- src/routes/api.js (sección del carrito)
+¿Cómo se maneja la concurrencia cuando dos usuarios intentan
+comprar el último producto en stock?
 ```
 
-**🎯 Observa cómo Code Reviewer:**
-- Identifica vulnerabilidades de seguridad
-- Detecta problemas de performance
-- Sugiere mejoras específicas
-- Explica el "por qué" de cada sugerencia
-- Prioriza los problemas (crítico, alto, medio, bajo)
+**🎯 Observa cómo Ask Mode:**
+- Analiza el código sin modificarlo
+- Explica la lógica y el flujo de datos
+- Identifica posibles problemas
+- Sugiere mejoras sin implementarlas
+- Responde preguntas específicas sobre el código
 
 **💡 Resultado Esperado:**
-Code Reviewer te dará un reporte detallado como:
+Ask Mode te dará explicaciones detalladas como:
 
 ```
-🔴 CRÍTICO:
-- No se valida que el producto existe antes de agregarlo al carrito
-- Falta validación de stock disponible
+El método calculateTotal() funciona así:
+1. Itera sobre cada item en el carrito
+2. Multiplica quantity × price para cada item
+3. Aplica descuentos si existen
+4. Suma todo para obtener el total final
 
-🟡 ALTO:
-- Query N+1 al obtener productos del carrito
-- No hay límite de items en el carrito
-
-🟢 MEDIO:
-- Falta manejo de errores específicos
-- Los mensajes de error exponen información interna
+Validaciones de seguridad en addToCart:
+✅ Verifica que el usuario esté autenticado
+✅ Valida que el productId sea válido
+✅ Comprueba stock disponible
+⚠️ FALTA: Validar que el producto existe
+⚠️ FALTA: Limitar cantidad máxima por producto
 ```
 
-![Code Review Output](../assets/lab2-review-output.png)
+**3. Mejora el código basándote en las sugerencias:**
 
-**3. Aplica las correcciones:**
-
-Cambia de vuelta a Code Mode y pídele que aplique las correcciones:
+Cambia de vuelta a Code Mode y pídele que aplique las mejoras:
 
 ```
-Aplica las correcciones sugeridas por el Code Reviewer,
-especialmente las de prioridad CRÍTICA y ALTA.
+Basándote en el análisis de Ask Mode, agrega las validaciones
+faltantes en el controlador addToCart:
+- Validar que el producto existe
+- Limitar cantidad máxima a 10 unidades por producto
 ```
 
-### Paso 4: Comparación con la Competencia
+## 🎯 Lo Que Acabas de Experimentar
 
-Ahora que has usado los modos de Bob, vamos a comparar con otras herramientas.
+### El Poder de los Modos Especializados
 
-**Pregunta a Bob (en Ask Mode):**
+Acabas de usar 3 modos diferentes para una sola tarea:
+
+**1. Plan Mode (📋) - El Arquitecto**
+- Diseñó la solución ANTES de escribir código
+- Consideró edge cases y seguridad
+- Generó diagramas de arquitectura
+- **Resultado:** Plan claro y estructurado
+
+**2. Code Mode (💻) - El Implementador**
+- Escribió código funcional y limpio
+- Siguió el plan establecido
+- Aplicó mejores prácticas automáticamente
+- **Resultado:** Código listo para producción
+
+**3. Ask Mode (❓) - El Analista**
+- Analizó el código sin modificarlo
+- Explicó la lógica y flujo de datos
+- Identificó mejoras potenciales
+- **Resultado:** Mejor comprensión del código
+
+### ¿Por Qué Esto es Diferente?
+
+**Flujo tradicional (sin modos):**
+```
+Tú piensas → Escribes código → Revisas manualmente → Corriges
+```
+
+**Flujo con Bob (con modos):**
+```
+Plan Mode diseña → Code Mode implementa → Ask Mode analiza → Code Mode mejora → Listo
+```
+
+**Ventaja:** Cada modo está optimizado para su tarea específica, como tener un equipo de expertos trabajando contigo.
+
+---
+
+## ✅ Checklist de Completitud del Lab 2
+
+Verifica que completaste todos los pasos:
+
+- [ ] Usaste Plan Mode para diseñar el carrito de compras
+- [ ] Cambiaste a Code Mode para implementar
+- [ ] Aplicaste los cambios y verificaste que funcionan
+- [ ] Usaste Ask Mode para entender el código
+- [ ] Aplicaste mejoras basadas en el análisis
+- [ ] Entendiste cuándo usar cada modo
+
+**Si completaste todo:** ¡Excelente! Ahora dominas el flujo de trabajo con modos.
+**Si falta algo:** Regresa y completa los pasos faltantes antes de continuar.
+
+---
+
+## 🛒 Ejercicio Práctico: Sistema de Carrito de Compras
+
+### 📋 Archivos Base Incluidos
+
+El directorio `ejercicio-carrito/` contiene archivos base con TODOs para que los completes con ayuda de Bob:
 
 ```
-Compara cómo habríamos hecho esta misma tarea 
-(diseñar, implementar y revisar el carrito de compras) 
-usando GitHub Copilot, Cursor y Claude Code.
-
-¿Cuáles son las ventajas de usar los modos de Bob?
+ejercicio-carrito/
+├── models/
+│   └── Cart.js              # Modelo base con TODOs
+├── controllers/
+│   └── cartController.js    # Controlador base con TODOs
+└── routes/
+    └── api.js               # Rutas base con TODOs
 ```
 
-## 📊 Comparación Detallada
+### ✅ Checklist de Implementación
 
-| Tarea | Bob (Modos) | GitHub Copilot | Cursor | Claude Code |
-|-------|-------------|----------------|--------|-------------|
-| **Diseño/Planificación** | ✅ Plan Mode especializado | ❌ No disponible | ⚠️ Chat genérico | ⚠️ Puede hacerlo pero sin especialización |
-| **Implementación** | ✅ Code Mode con confirmación | ✅ Autocompletado | ✅ Chat + edición | ✅ Bueno |
-| **Code Review** | ✅ Reviewer Mode especializado | ❌ No disponible | ⚠️ Limitado | ⚠️ Puede hacerlo |
-| **Cambio de Contexto** | ✅ Instantáneo entre modos | ❌ N/A | ⚠️ Manual | ⚠️ Manual |
-| **Especialización** | ✅ Cada modo optimizado | ❌ Genérico | ❌ Genérico | ⚠️ Parcial |
+#### Modelo (Cart.js)
+- [ ] Schema con userId (referencia a User)
+- [ ] Array de items con productId, quantity, price
+- [ ] Timestamps (createdAt, updatedAt)
+- [ ] Método calculateTotal()
+- [ ] Método addItem()
+- [ ] Método removeItem()
+- [ ] Método updateQuantity()
+- [ ] Método clear()
+
+#### Controlador (cartController.js)
+- [ ] addToCart con validación de producto existente
+- [ ] addToCart con validación de stock
+- [ ] removeFromCart funcionando
+- [ ] getCart con populate de productos
+- [ ] clearCart funcionando
+- [ ] updateQuantity con validación de stock
+- [ ] Manejo de errores en todos los métodos
+
+#### Rutas (api.js)
+- [ ] POST /api/cart/add implementada
+- [ ] DELETE /api/cart/remove/:productId implementada
+- [ ] GET /api/cart implementada
+- [ ] DELETE /api/cart/clear implementada
+- [ ] PUT /api/cart/update/:productId implementada
+- [ ] Middleware de autenticación en todas las rutas
+
+#### Seguridad y Calidad
+- [ ] Validación de entrada en todos los endpoints
+- [ ] Manejo apropiado de errores
+- [ ] Sin vulnerabilidades de inyección
+- [ ] Código analizado con Ask Mode
+- [ ] Mejoras sugeridas aplicadas
+
+### 💡 Tips para el Ejercicio
+
+- **No te saltes Plan Mode:** Diseñar antes de implementar ahorra tiempo
+- **Revisa cada cambio:** Code Mode te mostrará los cambios antes de aplicarlos
+- **Usa Ask Mode para entender:** Antes de modificar código complejo, pregunta cómo funciona
+- **Itera entre modos:** Plan → Code → Ask → Code es un flujo natural
+
+---
 
 ## 🎓 Ejercicio Desafío (Opcional)
 
@@ -240,12 +333,13 @@ Si terminas antes de tiempo, intenta estos desafíos:
 
 ### Desafío 1: Workflow Completo
 ```
-Usa los 3 modos (Plan → Code → Reviewer) para implementar
+Usa los 3 modos (Plan → Code → Ask) para implementar
 un sistema de wishlist (lista de deseos):
 
 1. Plan Mode: Diseña la arquitectura
 2. Code Mode: Implementa el código
-3. Reviewer: Revisa y mejora
+3. Ask Mode: Analiza y sugiere mejoras
+4. Code Mode: Aplica las mejoras
 ```
 
 ### Desafío 2: Refactoring con Modos
@@ -253,7 +347,7 @@ un sistema de wishlist (lista de deseos):
 1. Ask Mode: Analiza el código de authController.js
 2. Plan Mode: Diseña un refactoring para mejorar la seguridad
 3. Code Mode: Implementa las mejoras
-4. Reviewer: Verifica que todo esté correcto
+4. Ask Mode: Verifica que todo esté correcto
 ```
 
 ### Desafío 3: Documentación Multi-Modo
@@ -269,20 +363,20 @@ un sistema de wishlist (lista de deseos):
 2. **Cambia de modo según la tarea:** Es rápido y mejora la calidad del resultado
 3. **Los modos mantienen contexto:** Puedes referenciar conversaciones anteriores
 4. **Code Mode espera confirmación:** Revisa los cambios antes de aplicarlos
-5. **Reviewer Mode es tu segundo par de ojos:** Úsalo siempre antes de hacer commit
+5. **Ask Mode es tu consultor:** Úsalo para entender código antes de modificarlo
 
 ## 💡 Mejores Prácticas
 
 ### ✅ DO (Hacer)
 - Usa Plan Mode antes de escribir código complejo
-- Usa Code Reviewer antes de cada commit
+- Usa Ask Mode para entender código existente
 - Cambia de modo cuando cambies de tipo de tarea
 - Lee las sugerencias de cada modo cuidadosamente
 
 ### ❌ DON'T (No Hacer)
-- No uses Code Mode para hacer preguntas de análisis
-- No ignores las sugerencias de Code Reviewer
-- No implementes sin planificar primero
+- No uses Code Mode para hacer preguntas de análisis (usa Ask Mode)
+- No ignores las sugerencias de Ask Mode
+- No implementes sin planificar primero (usa Plan Mode)
 - No uses un solo modo para todo
 
 ## 🔄 Próximos Pasos

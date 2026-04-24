@@ -1,5 +1,10 @@
 # 🔍 LAB 1: Conociendo a Bob - Ask Mode
 
+> **📖 IMPORTANTE:** Para una mejor experiencia de lectura, activa el **Markdown Preview**:
+> - Presiona `Cmd + Shift + V` (Mac) o `Ctrl + Shift + V` (Windows/Linux)
+> - O haz clic derecho en este archivo y selecciona "Open Preview"
+> - Esto te permitirá ver las imágenes, diagramas y formato correctamente
+
 ![Ask Mode Banner](../assets/lab1-ask-mode.png)
 
 **Duración:** 8 minutos  
@@ -62,18 +67,15 @@ Deberías ver:
 
 ### Paso 2: Activar Ask Mode
 
-1. **Abre la paleta de comandos:**
-   - Mac: `Cmd + Shift + P`
-   - Windows/Linux: `Ctrl + Shift + P`
+1. **Abre el selector de modos:**
+   - Haz clic en el selector de modos de Bob ubicado en la parte superior derecha de la ventana
 
-2. **Escribe:** `Bob: Switch Mode`
-
-3. **Selecciona:** `❓ Ask Mode`
+2. **Selecciona:** `❓ Ask Mode`
 
 ![Activar Ask Mode](../assets/lab1-activate-ask.png)
 
-4. **Verifica que estás en Ask Mode:**
-   - Mira la esquina inferior derecha de VS Code
+3. **Verifica que estás en Ask Mode:**
+   - Mira la barra de estado en la parte inferior de la IDE de Bob
    - Deberías ver: `❓ Ask`
 
 ### Paso 3: Primera Pregunta - Análisis de Arquitectura
@@ -83,6 +85,7 @@ Ahora vamos a pedirle a Bob que analice la arquitectura del proyecto.
 **Abre el chat de Bob:**
 - Mac: `Cmd + Shift + I`
 - Windows/Linux: `Ctrl + Shift + I`
+- O haz clic en el ícono de chat en la barra lateral
 
 **Escribe esta pregunta:**
 
@@ -187,15 +190,55 @@ el flujo completo de una petición de login desde que
 llega al servidor hasta que se devuelve el token JWT.
 ```
 
-## 📊 Comparación con la Competencia
+## 🎉 Lo Que Acabas de Lograr
 
-| Característica | Bob Ask Mode | GitHub Copilot Chat | Cursor Chat | Claude Code |
-|----------------|--------------|---------------------|-------------|-------------|
-| **Análisis multi-archivo** | ✅ Hasta 5 archivos | ⚠️ 1-2 archivos | ⚠️ 2-3 archivos | ✅ Múltiples |
-| **Contexto persistente** | ✅ Toda la sesión | ❌ Limitado | ⚠️ Parcial | ✅ Bueno |
-| **Generación de diagramas** | ✅ Mermaid nativo | ❌ | ⚠️ Limitado | ⚠️ Limitado |
-| **Documentación estructurada** | ✅ Excelente | ⚠️ Básico | ⚠️ Básico | ✅ Bueno |
-| **Preguntas de seguimiento** | ✅ Inteligentes | ⚠️ Básicas | ⚠️ Básicas | ✅ Buenas |
+En solo 8 minutos, usaste Bob para:
+1. ✅ Analizar una aplicación completa sin leer código manualmente
+2. ✅ Identificar patrones arquitectónicos automáticamente
+3. ✅ Detectar problemas de seguridad potenciales
+4. ✅ Generar documentación profesional con diagramas
+
+**Tiempo estimado sin Bob:** 45-60 minutos
+**Tiempo con Bob:** 8 minutos
+**Ahorro:** ~85% de tiempo
+
+---
+
+## 💭 Reflexión: ¿Cómo Sería Esto en Otras Herramientas?
+
+Ahora que experimentaste Ask Mode de Bob, considera cómo harías esta misma tarea en otras herramientas:
+
+### GitHub Copilot Chat
+**Lo que tendrías que hacer:**
+- Analizar archivos uno por uno (no lee múltiples simultáneamente)
+- Re-explicar el contexto en cada pregunta
+- Escribir la documentación manualmente
+- Crear diagramas en otra herramienta
+
+**Tiempo estimado:** 20-25 minutos adicionales
+
+### Cursor
+**Lo que tendrías que hacer:**
+- Chat genérico sin especialización en análisis
+- Contexto limitado entre conversaciones
+- Documentación básica sin estructura
+
+**Tiempo estimado:** 15-20 minutos adicionales
+
+### Claude Code
+**Ventajas similares:**
+- ✅ Buen manejo de contexto
+- ✅ Puede analizar múltiples archivos
+
+**Diferencias:**
+- ❌ Sin modo especializado en análisis
+- ❌ No personalizable para tu flujo de trabajo
+
+**Tiempo estimado:** Similar a Bob, pero menos flexible
+
+---
+
+**La diferencia clave de Bob:** Modos especializados que optimizan cada tipo de tarea, no solo un chat genérico.
 
 ## 🎯 Puntos Clave para Recordar
 

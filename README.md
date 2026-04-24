@@ -1,5 +1,10 @@
 # 🤖 Bob Hands-On Lab - Descubre el Futuro del Desarrollo con IA
 
+> **📖 IMPORTANTE:** Para una mejor experiencia de lectura, activa el **Markdown Preview**:
+> - Presiona `Cmd + Shift + V` (Mac) o `Ctrl + Shift + V` (Windows/Linux)
+> - O haz clic derecho en este archivo y selecciona "Open Preview"
+> - Esto te permitirá ver las imágenes, diagramas y formato correctamente
+
 ![Bob Banner](./assets/bob-banner.png)
 
 Bienvenido al laboratorio práctico de **IBM Bob**, el asistente de IA que revoluciona la forma en que desarrollamos software. En este hands-on de 60 minutos, descubrirás por qué Bob se destaca de la competencia y cómo puede transformar tu flujo de trabajo.
@@ -16,27 +21,25 @@ Bienvenido al laboratorio práctico de **IBM Bob**, el asistente de IA que revol
 ## ⚡ Quick Start (10 minutos)
 
 ### Requisitos Previos
-- Visual Studio Code instalado
+- IDE de Bob instalada
 - Node.js 18+ (para algunos ejemplos)
 - Python 3.8+ (para ejemplos de seguridad)
 
-### Instalación de Bob
+### Configuración de Bob
 
-1. **Instalar la extensión de Bob en VS Code:**
-   - Abre VS Code
-   - Ve a Extensions (Cmd/Ctrl + Shift + X)
-   - Busca "IBM Bob"
-   - Haz clic en "Install"
+1. **Abrir la IDE de Bob:**
+   - Inicia la aplicación de Bob en tu sistema
+   - La IDE de Bob viene con todas las funcionalidades integradas
 
-2. **Configurar tu API Key:**
-   - Abre la paleta de comandos (Cmd/Ctrl + Shift + P)
-   - Escribe "Bob: Configure API Key"
-   - Ingresa tu API key de IBM
+2. **Configurar tu API Key (si es necesario):**
+   - Abre la configuración (Cmd/Ctrl + ,)
+   - Busca "API Key"
+   - Ingresa tu API key de IBM si se solicita
 
 3. **Verificar instalación:**
-   - Presiona `Cmd/Ctrl + Shift + P`
-   - Escribe "Bob: Start Chat"
-   - Deberías ver la interfaz de Bob
+   - Abre un proyecto o carpeta
+   - Presiona `Cmd/Ctrl + Shift + I` para abrir el chat de Bob
+   - Deberías ver la interfaz de Bob lista para usar
 
 ![Instalación de Bob](./assets/bob-installation.png)
 
@@ -58,7 +61,7 @@ Bienvenido al laboratorio práctico de **IBM Bob**, el asistente de IA que revol
 **Lo que harás:**
 - **Code Mode:** Implementar una nueva funcionalidad
 - **Plan Mode:** Diseñar una solución arquitectónica
-- **Code Reviewer:** Revisar cambios y detectar problemas
+- **Orchestrator:** Revisar cambios y detectar problemas
 
 ### 🛡️ [LAB 3: Bob el Guardián - Seguridad](./lab-3-seguridad/README.md)
 **Duración:** 10 minutos  

@@ -1,5 +1,10 @@
 # 🔌 LAB 5: Conecta Bob al Mundo - MCP con Tavily
 
+> **📖 IMPORTANTE:** Para una mejor experiencia de lectura, activa el **Markdown Preview**:
+> - Presiona `Cmd + Shift + V` (Mac) o `Ctrl + Shift + V` (Windows/Linux)
+> - O haz clic derecho en este archivo y selecciona "Open Preview"
+> - Esto te permitirá ver las imágenes, diagramas y formato correctamente
+
 ![MCP Tavily Banner](../assets/lab5-mcp-tavily.png)
 
 **Duración:** 12 minutos  
@@ -16,35 +21,71 @@ Al finalizar este laboratorio, serás capaz de:
 - ✅ Combinar MCP con modos personalizados
 - ✅ Crear tus propias integraciones MCP
 
-## 🤔 ¿Qué es MCP?
+## 🤔 ¿Qué es MCP? (Explicación Simple)
 
-**MCP (Model Context Protocol)** es un protocolo estándar que permite a los modelos de IA interactuar con herramientas externas de forma segura y estructurada.
+### Analogía del Traductor
 
-### 💡 Analogía Simple
+Imagina que Bob es un experto que solo habla español, y Tavily (búsqueda web) solo habla inglés.
 
-Piensa en MCP como un "traductor universal":
-- **Bob** habla "lenguaje de IA"
-- **Tavily** habla "lenguaje de búsqueda web"
-- **MCP** traduce entre ambos
+**Sin MCP:**
+```
+Bob: "No puedo buscar en la web, no hablo ese idioma"
+```
 
-### 🌟 ¿Por Qué es Importante?
+**Con MCP:**
+```
+MCP: "Yo traduzco entre Bob y Tavily"
+Bob: "Ahora puedo buscar en la web a través de MCP"
+```
 
-Sin MCP, Bob solo puede trabajar con información que ya conoce (datos de entrenamiento). Con MCP, Bob puede:
+### En Términos Técnicos (Opcional)
 
-- 🌐 **Buscar información actualizada en la web**
-- 📊 **Consultar bases de datos en tiempo real**
-- 🔧 **Ejecutar herramientas especializadas**
-- 🤖 **Interactuar con APIs externas**
-- 📈 **Obtener datos en tiempo real**
+**MCP (Model Context Protocol)** es un protocolo estándar que permite a Bob:
+- Comunicarse con herramientas externas de forma segura
+- Obtener información en tiempo real
+- Ejecutar acciones en otros sistemas
+- Mantener la seguridad y control
 
-## 🏆 Ventaja Competitiva
+**Piénsalo como:** Un adaptador universal que conecta Bob con el mundo exterior.
 
-| Característica | Bob + MCP | GitHub Copilot | Cursor | Claude Code |
-|----------------|-----------|----------------|--------|-------------|
-| **Búsqueda web en tiempo real** | ✅ Nativa | ❌ | ❌ | ⚠️ Limitada |
-| **Integraciones personalizadas** | ✅ Ilimitadas | ❌ | ⚠️ Básicas | ⚠️ Limitadas |
-| **Protocolo estándar** | ✅ MCP | ❌ | ❌ | ⚠️ Propietario |
-| **Extensibilidad** | ✅ Total | ❌ | ⚠️ Limitada | ⚠️ Limitada |
+### ¿Qué Puedes Conectar con MCP?
+
+- 🔍 **Búsqueda Web** (Tavily, Google)
+- 💬 **Comunicación** (Slack, Teams)
+- 📊 **Bases de Datos** (PostgreSQL, MongoDB)
+- 🔧 **APIs** (GitHub, Jira, cualquier API REST)
+- 📁 **Almacenamiento** (S3, Google Drive)
+- 🤖 **Automatización** (Zapier, n8n)
+
+**En este lab usaremos Tavily, pero el concepto aplica para cualquier herramienta.**
+
+---
+
+## 💡 ¿Por Qué MCP es un Game-Changer?
+
+### El Problema Sin MCP
+```
+Usuario: "¿Cuánto cuesta GitHub Copilot Enterprise?"
+Bob: "Según mis datos de entrenamiento de [fecha antigua]..."
+```
+❌ Información desactualizada
+❌ No puede verificar precios actuales
+❌ Limitado a conocimiento estático
+
+### La Solución Con MCP
+```
+Usuario: "¿Cuánto cuesta GitHub Copilot Enterprise?"
+Bob: [Busca en Tavily] "Según la página oficial (actualizada hoy)..."
+```
+✅ Información en tiempo real
+✅ Fuentes verificables
+✅ Conocimiento dinámico
+
+**Esto significa que Bob puede:**
+- 🌐 Buscar información actualizada mientras trabajas
+- 📊 Verificar datos en tiempo real
+- 🔗 Conectarse con cualquier herramienta externa
+- 🤖 Automatizar tareas que requieren datos externos
 
 ## 🔍 ¿Qué es Tavily?
 
@@ -137,12 +178,11 @@ echo ".env" >> .gitignore
 
 Ahora vamos a configurar Bob para usar Tavily a través de MCP.
 
-**1. Abre la configuración de Bob:**
-```
-Cmd/Ctrl + Shift + P → Bob: Open Settings
-```
+**1. Abre la configuración de la IDE de Bob:**
 
-**2. Busca la sección MCP:**
+Ve a Preferencias → Configuración en el menú de la IDE.
+
+**2. Busca la sección MCP y agrega la configuración:**
 ```json
 {
   "bob.mcp.servers": {
@@ -162,15 +202,13 @@ Cmd/Ctrl + Shift + P → Bob: Open Settings
 
 ![MCP Configuration](../assets/lab5-mcp-config.png)
 
-**3. Reinicia Bob:**
-```
-Cmd/Ctrl + Shift + P → Bob: Reload Window
-```
+**3. Reinicia la IDE de Bob:**
+
+Simplemente reinicia la aplicación.
 
 **4. Verifica la conexión:**
-```
-Cmd/Ctrl + Shift + P → Bob: Show MCP Status
-```
+
+Verifica el estado de MCP en la configuración de Bob.
 
 Deberías ver:
 ```
@@ -182,9 +220,8 @@ Deberías ver:
 Vamos a probar que Bob puede buscar en la web usando Tavily.
 
 **1. Cambia a Advance Mode:**
-```
-Cmd/Ctrl + Shift + P → Bob: Switch Mode → 🚀 Advance
-```
+
+Haz clic en el selector de modos de Bob ubicado en la parte superior derecha de la ventana y selecciona **🚀 Advance**.
 
 > **Nota:** Solo Advance Mode puede usar MCP tools.
 
@@ -229,9 +266,8 @@ Para cada uno, necesito:
 Ahora viene la parte poderosa: combinar nuestro modo "Pricing Comparison Expert" con MCP.
 
 **1. Activa el modo personalizado:**
-```
-Cmd/Ctrl + Shift + P → Bob: Switch Mode → Pricing Comparison Expert
-```
+
+Haz clic en el selector de modos de Bob ubicado en la parte superior derecha de la ventana y selecciona **Pricing Comparison Expert**.
 
 **2. Verifica que MCP esté habilitado:**
 

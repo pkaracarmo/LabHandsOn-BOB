@@ -30,4 +30,4 @@ customModes:
       - command
       - mcp
       - browser
-    source: project
+    source: project%

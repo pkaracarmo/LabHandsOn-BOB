@@ -1,5 +1,10 @@
 # 🚀 LAB 4: Crea tu Propio Bob - Modo Personalizado
 
+> **📖 IMPORTANTE:** Para una mejor experiencia de lectura, activa el **Markdown Preview**:
+> - Presiona `Cmd + Shift + V` (Mac) o `Ctrl + Shift + V` (Windows/Linux)
+> - O haz clic derecho en este archivo y selecciona "Open Preview"
+> - Esto te permitirá ver las imágenes, diagramas y formato correctamente
+
 ![Custom Mode Banner](../assets/lab4-custom-mode.png)
 
 **Duración:** 12 minutos  
@@ -15,9 +20,38 @@ Al finalizar este laboratorio, serás capaz de:
 - ✅ Probar y validar tu modo personalizado
 - ✅ Publicar tu modo en el marketplace (opcional)
 
+## 🎯 Antes de Empezar
+
+### ¿Qué Vamos a Hacer?
+
+En este lab crearás tu primer modo personalizado de Bob. Piensa en ello como "entrenar" a Bob para ser un experto en algo específico.
+
+**Analogía:** Es como contratar un consultor especializado:
+- Un consultor genérico sabe un poco de todo
+- Un consultor especializado es experto en UN tema específico
+- **Tu modo personalizado = Consultor especializado**
+
+### Lo Que Necesitas Saber
+
+**No te preocupes si:**
+- ❌ Nunca has creado un modo antes
+- ❌ No conoces YAML en profundidad
+- ❌ No sabes qué poner en cada sección
+
+**Bob te guiará paso a paso** y usaremos una plantilla lista para modificar.
+
+### Resultado Final
+
+Al terminar este lab, tendrás:
+1. ✅ Un modo personalizado funcionando
+2. ✅ Entendimiento de cómo crear más modos
+3. ✅ Capacidad de adaptar Bob a tus necesidades específicas
+
+---
+
 ## 🤔 ¿Qué son los Modos Personalizados?
 
-Los **modos personalizados** te permiten crear "versiones especializadas" de Bob para tareas específicas de tu organización. Es como contratar un experto dedicado que conoce exactamente tu dominio.
+Los **modos personalizados** te permiten crear "versiones especializadas" de Bob para tareas específicas de tu organización.
 
 ### 💡 Casos de Uso Reales
 
@@ -29,35 +63,36 @@ Los **modos personalizados** te permiten crear "versiones especializadas" de Bob
 | **DevOps** | Infrastructure Auditor | Revisa IaC contra best practices |
 | **Legal** | Contract Reviewer | Analiza contratos y términos |
 
-### 🏆 Ventaja Competitiva
+---
 
-**Ninguna otra herramienta permite esto:**
-- ❌ **GitHub Copilot:** No tiene modos personalizables
-- ❌ **Cursor:** No permite crear agentes especializados
-- ❌ **Claude Code:** Limitado a configuración básica
-- ✅ **Bob:** Modos completamente personalizables con YAML
+## 📋 Anatomía de un Modo Personalizado (Versión Simple)
 
-## 📋 Anatomía de un Modo Personalizado
-
-Un modo personalizado se define en un archivo YAML con esta estructura:
+Un modo personalizado tiene 4 partes principales:
 
 ```yaml
 customModes:
-  - slug: nombre-unico-del-modo          # Identificador único
-    name: Nombre Visible del Modo        # Nombre que verás en la UI
-    roleDefinition: |                    # Definición del rol (lo más importante)
-      Descripción detallada del rol...
-    whenToUse: |                         # Cuándo usar este modo
-      Descripción de casos de uso...
-    description: Descripción corta       # Descripción breve
-    groups:                              # Permisos y capacidades
-      - read                             # Leer archivos
-      - edit                             # Editar archivos
-      - command                          # Ejecutar comandos
-      - mcp                              # Usar MCP tools
-      - browser                          # Usar browser automation
-    source: project                      # Ámbito del modo
+  - slug: nombre-del-modo              # 1️⃣ ID único (sin espacios)
+    name: Nombre Visible               # 2️⃣ Lo que ves en la UI
+    
+    roleDefinition: |                  # 3️⃣ EL CEREBRO (más importante)
+      Aquí defines QUÉ sabe hacer el modo
+      y CÓMO debe comportarse
+    
+    groups:                            # 4️⃣ PERMISOS
+      - read                           # ¿Puede leer archivos?
+      - edit                           # ¿Puede editar archivos?
+      - mcp                            # ¿Puede usar herramientas externas?
 ```
+
+### 🧠 La Parte Más Importante: roleDefinition
+
+Esto es donde le dices a Bob:
+- **Quién es:** "Eres un experto en comparación de precios"
+- **Qué sabe:** "Conoces los precios de todas las herramientas de IA"
+- **Cómo trabaja:** "Siempre buscas información actualizada"
+- **Qué produce:** "Generas reportes ejecutivos en formato Word"
+
+**Piénsalo como escribir una descripción de trabajo para un empleado.**
 
 ## 🚀 Ejercicio Práctico: Pricing Comparison Expert
 
@@ -155,24 +190,20 @@ Ahora vamos a instalar este modo en Bob.
 cp bob-custom-modes.yaml ~/.bob/custom-modes.yaml
 ```
 
-**2. O manualmente:**
-- Abre VS Code Settings (Cmd/Ctrl + ,)
+**2. O manualmente en la IDE de Bob:**
+- Abre la configuración (Cmd/Ctrl + ,)
 - Busca "Bob Custom Modes"
 - Pega el contenido del archivo YAML
 
 ![Install Custom Mode](../assets/lab4-install-mode.png)
 
 **3. Reinicia Bob:**
-```
-Cmd/Ctrl + Shift + P → Bob: Reload Window
-```
+
+Simplemente reinicia la IDE de Bob para cargar el nuevo modo.
 
 **4. Verifica la instalación:**
-```
-Cmd/Ctrl + Shift + P → Bob: Switch Mode
-```
 
-Deberías ver: `Pricing Comparison Expert` en la lista.
+Haz clic en el selector de modos de Bob ubicado en la parte superior derecha de la ventana. Deberías ver: `Pricing Comparison Expert` en la lista.
 
 ![Mode List](../assets/lab4-mode-list.png)
 
@@ -181,9 +212,8 @@ Deberías ver: `Pricing Comparison Expert` en la lista.
 Ahora vamos a usar nuestro modo personalizado.
 
 **1. Activa el modo:**
-```
-Cmd/Ctrl + Shift + P → Bob: Switch Mode → Pricing Comparison Expert
-```
+
+Haz clic en el selector de modos de Bob ubicado en la parte superior derecha de la ventana y selecciona **Pricing Comparison Expert**.
 
 **2. Abre el chat de Bob y prueba:**
 
@@ -290,16 +320,49 @@ customModes:
 3. Instálala en Bob
 4. Pruébala con la API del LAB 1
 
-## 📊 Comparación: Modos Personalizados
+## 🆘 Solución de Problemas Comunes
 
-| Característica | Bob Custom Modes | Otros IDEs |
-|----------------|------------------|------------|
-| **Facilidad de creación** | ✅ YAML simple | ❌ No disponible |
-| **Conocimiento especializado** | ✅ Ilimitado | ❌ N/A |
-| **Integración con MCP** | ✅ Nativa | ❌ N/A |
-| **Compartir con equipo** | ✅ Archivo YAML | ❌ N/A |
-| **Marketplace** | ✅ Disponible | ❌ N/A |
-| **Versionamiento** | ✅ Git-friendly | ❌ N/A |
+### Problema 1: "No veo mi modo en la lista"
+**Solución:**
+1. Verifica que el archivo YAML esté en la ubicación correcta
+2. Reinicia la IDE de Bob
+3. Verifica que no haya errores de sintaxis en el YAML
+
+### Problema 2: "El modo no hace lo que espero"
+**Solución:**
+1. Revisa el `roleDefinition` - debe ser muy específico
+2. Agrega más ejemplos de lo que debe hacer
+3. Prueba con instrucciones más detalladas
+
+### Problema 3: "Error de permisos"
+**Solución:**
+1. Verifica la sección `groups`
+2. Agrega los permisos necesarios (read, edit, mcp, etc.)
+3. Reinicia la IDE de Bob después de cambiar permisos
+
+### Problema 4: "El YAML tiene errores"
+**Solución:**
+1. Verifica la indentación (usa espacios, no tabs)
+2. Asegúrate que todos los strings multilínea usen `|`
+3. Usa un validador YAML online si es necesario
+
+### Problema 5: "El modo no usa MCP"
+**Solución:**
+1. Verifica que `mcp` esté en la lista de `groups`
+2. Asegúrate que MCP esté configurado (ver LAB 5)
+3. Menciona explícitamente en roleDefinition que debe usar MCP
+
+---
+
+## 🎉 Lo Que Acabas de Lograr
+
+En solo 12 minutos, has:
+1. ✅ Creado tu primer modo personalizado de Bob
+2. ✅ Entendido la estructura de un modo (YAML)
+3. ✅ Configurado permisos y capacidades
+4. ✅ Probado el modo con casos reales
+
+**La diferencia clave de Bob:** Puedes crear expertos especializados para cualquier dominio, algo que ninguna otra herramienta permite.
 
 ## 🎓 Ejercicios Desafío
 
