@@ -65,23 +65,173 @@ Los **modos personalizados** te permiten crear "versiones especializadas" de Bob
 
 ---
 
-## 📋 Anatomía de un Modo Personalizado (Versión Simple)
+## 📋 Anatomía de un Modo Personalizado (Completa)
 
-Un modo personalizado tiene 4 partes principales:
+Un modo personalizado tiene múltiples campos que definen su comportamiento y capacidades:
 
 ```yaml
 customModes:
-  - slug: nombre-del-modo              # 1️⃣ ID único (sin espacios)
+  - slug: nombre-del-modo              # 1️⃣ ID único (lowercase, números, guiones)
     name: Nombre Visible               # 2️⃣ Lo que ves en la UI
+    description: Breve descripción     # 3️⃣ Descripción corta del modo
+    scope: project                     # 4️⃣ Alcance: 'project' o 'global'
     
-    roleDefinition: |                  # 3️⃣ EL CEREBRO (más importante)
+    roleDefinition: |                  # 5️⃣ EL CEREBRO (más importante)
       Aquí defines QUÉ sabe hacer el modo
       y CÓMO debe comportarse
     
-    groups:                            # 4️⃣ PERMISOS
-      - read                           # ¿Puede leer archivos?
-      - edit                           # ¿Puede editar archivos?
-      - mcp                            # ¿Puede usar herramientas externas?
+    whenToUse: |                       # 6️⃣ Guía para cuándo usar (opcional)
+      Orientación para Bob sobre cuándo
+      este modo debe ser usado
+    
+    customInstructions: |              # 7️⃣ Instrucciones específicas (opcional)
+      Instrucciones adicionales para
+      el comportamiento del modo
+    
+    groups:                            # 8️⃣ HERRAMIENTAS DISPONIBLES
+      - read                           # Leer archivos
+      - edit                           # Editar archivos
+      - browser                        # Usar navegador
+      - command                        # Ejecutar comandos
+      - mcp                            # Usar MCP
+      - switch                         # Cambiar entre modos
+```
+
+### 📝 Descripción Detallada de Cada Campo
+
+#### 1️⃣ **Slug** (Requerido)
+- **Propósito:** Identificador único del modo
+- **Formato:** Solo letras minúsculas, números y guiones
+- **Ejemplo:** `pricing-comparison-expert`, `api-doc-generator`
+- **Regla:** Debe ser único en tu configuración
+
+#### 2️⃣ **Name** (Requerido)
+- **Propósito:** Nombre visible en la interfaz de usuario
+- **Formato:** Texto legible, puede incluir espacios y mayúsculas
+- **Ejemplo:** `Pricing Comparison Expert`, `API Documentation Generator`
+- **Tip:** Usa nombres descriptivos y profesionales
+
+#### 3️⃣ **Description** (Requerido)
+- **Propósito:** Breve descripción del propósito del modo
+- **Formato:** Una o dos líneas de texto
+- **Ejemplo:** `Compare pricing across AI coding tools and generate executive reports`
+- **Tip:** Sé conciso pero descriptivo
+
+#### 4️⃣ **Scope** (Requerido)
+- **Propósito:** Define dónde se guarda y aplica el modo
+- **Opciones:**
+  - `project`: Solo disponible en el proyecto actual (recomendado para modos específicos)
+  - `global`: Disponible en todos los proyectos (para modos generales)
+- **Regla:** Los modos de proyecto tienen precedencia sobre los globales
+
+#### 5️⃣ **Role Definition** (Requerido) - EL CEREBRO
+- **Propósito:** Define la personalidad, conocimiento y comportamiento del modo
+- **Formato:** Texto multilínea usando `|`
+- **Contenido típico:**
+  - Quién es el modo (expertise)
+  - Qué conocimientos tiene
+  - Cómo debe trabajar
+  - Qué debe producir
+  - Principios y reglas a seguir
+
+**Ejemplo:**
+```yaml
+roleDefinition: |
+  You are Bob, an expert at comparing the price and cost of
+  coding agents in the market.
+  
+  ## Core Principles
+  - Always use current market data
+  - Calculate cost per million tokens
+  - Generate professional reports
+```
+
+**Piénsalo como:** Escribir una descripción de trabajo detallada para un empleado especializado.
+
+#### 6️⃣ **When to Use** (Opcional pero Recomendado)
+- **Propósito:** Guía para Bob (especialmente Orchestrator) sobre cuándo usar este modo
+- **Formato:** Texto multilínea
+- **Ejemplo:**
+```yaml
+whenToUse: |
+  Use this mode when you need to:
+  - Compare pricing between AI coding tools
+  - Generate cost analysis reports
+  - Calculate ROI for enterprise clients
+```
+- **Beneficio:** Ayuda al modo Orchestrator a elegir el modo correcto automáticamente
+
+#### 7️⃣ **Custom Instructions** (Opcional)
+- **Propósito:** Instrucciones adicionales específicas para el modo
+- **Formato:** Texto multilínea
+- **Uso:** Para agregar comportamientos o restricciones específicas
+- **Ejemplo:**
+```yaml
+customInstructions: |
+  - Always verify pricing information is current
+  - Include disclaimers about pricing changes
+  - Format currency in USD
+```
+
+#### 8️⃣ **Available Tools / Groups** (Requerido)
+- **Propósito:** Define qué herramientas puede usar el modo
+- **Opciones disponibles:**
+  - `read`: Leer archivos del proyecto
+  - `edit`: Crear y modificar archivos
+  - `browser`: Automatización de navegador web
+  - `command`: Ejecutar comandos en terminal
+  - `mcp`: Usar Model Context Protocol (herramientas externas)
+  - `switch`: Cambiar entre diferentes modos
+
+**Ejemplo completo:**
+```yaml
+groups:
+  - read      # Necesario para analizar código
+  - edit      # Necesario para crear reportes
+  - browser   # Para buscar precios actualizados
+  - mcp       # Para usar herramientas de búsqueda
+```
+
+**Principio de seguridad:** Solo incluye las herramientas que el modo realmente necesita.
+
+### 🎯 Ejemplo Completo de Anatomía
+
+```yaml
+customModes:
+  - slug: pricing-comparison-expert
+    name: Pricing Comparison Expert
+    description: Compare AI coding tool pricing and generate executive reports
+    scope: project
+    
+    roleDefinition: |
+      You are Bob, an expert at comparing the price and cost of
+      coding agents in the market.
+      
+      ## Core Principles
+      - Bob Enterprise Plan: $20/user/month + $2.5 per million tokens
+      - Always use current market data
+      - Calculate total cost of ownership (TCO)
+      
+      ## You excel at:
+      - Using websearch to find current pricing
+      - Creating professional Word documents
+      - Calculating ROI and cost comparisons
+    
+    whenToUse: |
+      Use this mode when you need to compare pricing between
+      IBM Bob and competitors like GitHub Copilot, Cursor, or Claude Code.
+    
+    customInstructions: |
+      - Always include pricing disclaimers
+      - Format all currency in USD
+      - Generate executive-level reports
+    
+    groups:
+      - read
+      - edit
+      - browser
+      - command
+      - mcp
 ```
 
 ### 🧠 La Parte Más Importante: roleDefinition
@@ -179,33 +329,48 @@ groups:
   - browser   # Automatización de browser
 ```
 
-### Paso 3: Instalar el Modo Personalizado
+### Paso 3: Importar el Modo Personalizado
 
-Ahora vamos a instalar este modo en Bob.
+Ahora vamos a importar este modo en Bob usando la interfaz gráfica.
 
-**1. Copia el archivo de configuración:**
+**1. Abre la configuración de Bob:**
 
-```bash
-# Desde el directorio del lab
-cp bob-custom-modes.yaml ~/.bob/custom-modes.yaml
-```
+- Haz clic en el ícono de configuración (⚙️)
+![Mode Settings](../assets/lab4-mode-settings.png)
 
-**2. O manualmente en la IDE de Bob:**
-- Abre la configuración (Cmd/Ctrl + ,)
-- Busca "Bob Custom Modes"
-- Pega el contenido del archivo YAML
+**2. Navega a la sección de Modos:**
 
-![Install Custom Mode](../assets/lab4-install-mode.png)
+- En el menú lateral izquierdo, busca y haz clic en **"Modes"** (Modos)
+- Verás la lista de modos existentes (Ask, Plan, Code, Advanced, Orchestrator)
 
-**3. Reinicia Bob:**
+![Import Mode](../assets/lab4-import-model.png)
 
-Simplemente reinicia la IDE de Bob para cargar el nuevo modo.
+**3. Importa el modo desde el archivo YAML:**
 
-**4. Verifica la instalación:**
+- Haz clic en el botón **"Import"** (Importar) ubicado en la parte superior de la sección de modos
+- Se abrirá un explorador de archivos
+- Navega hasta el directorio `lab-4-modo-personalizado/`
+- Selecciona el archivo `bob-custom-modes.yaml`
+- Haz clic en **"Open"** (Abrir)
 
-Haz clic en el selector de modos de Bob ubicado en la parte superior derecha de la ventana. Deberías ver: `Pricing Comparison Expert` en la lista.
+![Import Mode Button](../assets/lab4-import-yaml.png)
 
-![Mode List](../assets/lab4-mode-list.png)
+**4. Verifica la importación:**
+
+- Bob cargará automáticamente el modo desde el archivo YAML
+- Deberías ver un mensaje de confirmación: "Mode imported successfully"
+- El nuevo modo aparecerá en la lista de modos disponibles
+
+![Import Mode Button](../assets/lab4-import-confirmation.png)
+
+**5. Confirma que el modo está disponible:**
+
+- Haz clic en el selector de modos de Bob ubicado en la parte superior derecha de la ventana
+- Deberías ver **"Pricing Comparison Expert"** en la lista de modos
+
+![Mode Selector](../assets/lab4-mode-viewer.png)
+
+**💡 Nota:** No necesitas reiniciar Bob. El modo estará disponible inmediatamente después de importarlo.
 
 ### Paso 4: Probar el Modo
 
@@ -213,7 +378,9 @@ Ahora vamos a usar nuestro modo personalizado.
 
 **1. Activa el modo:**
 
-Haz clic en el selector de modos de Bob ubicado en la parte superior derecha de la ventana y selecciona **Pricing Comparison Expert**.
+Haz clic en el selector de modos de Bob ubicado en el chat lateral y selecciona **Pricing Comparison Expert**.
+
+![Mode Selector](../assets/lab4-mode-select.png)
 
 **2. Abre el chat de Bob y prueba:**
 
@@ -271,6 +438,14 @@ roleDefinition: |
 ### Paso 6: Crear Tu Propio Modo
 
 Ahora es tu turno. Vamos a crear un modo completamente nuevo.
+
+volvamos a donde importaste el archivo `bob-custom-modes.yaml` y esta vez en vez de precionar el botopn de importar presionamos el boton de crear
+
+![Mode Selector](../assets/lab4-create-models.png)
+
+deberaz llenjar este formlauri y presionar el boton de crear
+
+![Mode Selector](../assets/lab4-form.png)
 
 **Escenario:** Crea un modo "API Documentation Expert" que:
 - Analiza código de APIs
@@ -434,28 +609,87 @@ Crea un modo que:
 4. **No olvides documentar**
    - Siempre incluye description y whenToUse
 
-## 🌐 Publicar en el Marketplace (Opcional)
+## 📤 Exportar Modos Personalizados
 
-Si tu modo es útil para otros, puedes publicarlo:
+Una vez que hayas creado y probado tu modo personalizado, puedes exportarlo para compartirlo con otros miembros de tu equipo o la comunidad.
 
-**1. Prepara tu modo:**
-```bash
-# Valida el YAML
-bob validate-mode bob-custom-modes.yaml
+### ¿Por Qué Exportar Modos?
 
-# Genera documentación
-bob generate-mode-docs bob-custom-modes.yaml
+- **Compartir con el equipo:** Distribuye modos especializados a otros desarrolladores
+- **Backup:** Guarda una copia de tus modos personalizados
+- **Versionado:** Mantén diferentes versiones de tus modos
+- **Colaboración:** Comparte modos útiles con la comunidad
+
+### Paso a Paso: Exportar un Modo
+
+**1. Abre la configuración de Bob:**
+
+- Haz clic en el ícono de configuración (⚙️):
+
+![Mode Settings](../assets/lab4-mode-settings.png)
+
+**2. Navega a la sección de Modos:**
+
+- En el menú lateral izquierdo, haz clic en **"Modes"** (Modos)
+- Verás la lista de todos tus modos disponibles
+
+![Mode Settings](../assets/lab4-models.png)
+
+**3. Selecciona el modo que deseas exportar:**
+
+- Haz clic en el modo que quieres exportar (por ejemplo, "Web designer")
+- Se abrirá la configuración detallada del modo
+
+![Mode Selector](../assets/lab4-export-mode.png)
+
+**4. Exporta el modo:**
+
+- Haz clic en el botón **"Export"** (Exportar) ubicado en la parte superior o inferior de la configuración del modo
+- Se abrirá un diálogo para guardar el archivo
+- Elige la ubicación donde deseas guardar el archivo
+- El archivo se guardará con el nombre del modo y extensión `.yaml` (por ejemplo, `web-designer-export.yaml`)
+
+![Export Mode](../assets/lab4-yaml.png)
+
+**5. Verifica el archivo exportado:**
+
+- Navega a la ubicación donde guardaste el archivo
+- Abre el archivo `.yaml` para verificar que contiene toda la configuración del modo
+- El archivo estará listo para compartir o importar en otra instalación de Bob
+
+### 💡 Consejos para Exportar Modos
+
+**Antes de exportar:**
+- ✅ Prueba el modo exhaustivamente
+- ✅ Verifica que toda la configuración esté completa
+- ✅ Asegúrate de que no contenga información sensible (API keys, tokens, etc.)
+- ✅ Documenta bien el `description` y `whenToUse`
+
+**Al compartir:**
+- 📝 Incluye un README con instrucciones de uso
+- 📝 Documenta los requisitos (MCP tools necesarios, etc.)
+- 📝 Proporciona ejemplos de uso
+- 📝 Indica la versión de Bob compatible
+
+**Ejemplo de estructura para compartir:**
+```
+mi-modo-personalizado/
+├── pricing-comparison-expert.yaml    # El modo exportado
+├── README.md                          # Documentación
+├── examples/                          # Ejemplos de uso
+│   └── example-usage.md
+└── screenshots/                       # Capturas de pantalla
+    └── mode-in-action.png
 ```
 
-**2. Publica:**
-```bash
-bob publish-mode bob-custom-modes.yaml
-```
+### 🔄 Ciclo Completo: Importar → Personalizar → Exportar
 
-**3. Comparte:**
-- URL del marketplace
-- README con ejemplos
-- Video demo (opcional)
+1. **Importar:** Carga un modo base o de la comunidad
+2. **Personalizar:** Ajusta el modo a tus necesidades específicas
+3. **Probar:** Valida que funcione correctamente
+4. **Exportar:** Guarda y comparte tu modo mejorado
+
+Este ciclo te permite colaborar y mejorar continuamente los modos personalizados.
 
 ## 🔄 Próximos Pasos
 

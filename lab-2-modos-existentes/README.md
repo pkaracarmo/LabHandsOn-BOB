@@ -14,7 +14,7 @@
 ## 🎯 Objetivos de Aprendizaje
 
 Al finalizar este laboratorio, serás capaz de:
-- ✅ Entender qué son los modos de Bob y por qué son únicos
+- ✅ Entender qué son los modos de Bob
 - ✅ Cambiar entre diferentes modos según la tarea
 - ✅ Usar Code Mode para implementar funcionalidades
 - ✅ Usar Plan Mode para diseñar soluciones
