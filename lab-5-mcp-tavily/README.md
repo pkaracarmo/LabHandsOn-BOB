@@ -1,4 +1,4 @@
-# 🔌 LAB 5: Conecta Bob al Mundo - MCP con Tavily
+# 🔌 LAB 5: Conectando Bob al Mundo - MCP con Tavily
 
 > **📖 IMPORTANTE:** Para una mejor experiencia de lectura, activa el **Markdown Preview**:
 > - Presiona `Cmd + Shift + V` (Mac) o `Ctrl + Shift + V` (Windows/Linux)
@@ -7,23 +7,21 @@
 
 ![MCP Tavily Banner](../assets/lab5-mcp-tavily.png)
 
-**Duración:** 12 minutos  
+**Duración:** 10 minutos  
 **Dificultad:** ⭐⭐⭐ Avanzado  
-**Objetivo:** Integrar Bob con Tavily Search API usando MCP
+**Modo de Bob:** Advanced Mode (🛠️)
 
 ## 🎯 Objetivos de Aprendizaje
 
 Al finalizar este laboratorio, serás capaz de:
-- ✅ Entender qué es MCP (Model Context Protocol)
+- ✅ Entender qué es MCP en palabras simples
 - ✅ Configurar Tavily Search API
 - ✅ Conectar Bob con herramientas externas
 - ✅ Realizar búsquedas web en tiempo real desde Bob
-- ✅ Combinar MCP con modos personalizados
-- ✅ Crear tus propias integraciones MCP
 
-## 🤔 ¿Qué es MCP? (Explicación Simple)
+## 🤔 ¿Qué es MCP?
 
-### Analogía del Traductor
+### Analogía Simple
 
 Imagina que Bob es un experto que solo habla español, y Tavily (búsqueda web) solo habla inglés.
 
@@ -38,74 +36,28 @@ MCP: "Yo traduzco entre Bob y Tavily"
 Bob: "Ahora puedo buscar en la web a través de MCP"
 ```
 
-### En Términos Técnicos (Opcional)
+### En Palabras Simples
 
-**MCP (Model Context Protocol)** es un protocolo estándar que permite a Bob:
-- Comunicarse con herramientas externas de forma segura
-- Obtener información en tiempo real
-- Ejecutar acciones en otros sistemas
-- Mantener la seguridad y control
+**MCP (Model Context Protocol)** permite a Bob conectarse con herramientas externas.
 
-**Piénsalo como:** Un adaptador universal que conecta Bob con el mundo exterior.
+Piénsalo como: **Un adaptador universal que conecta Bob con el mundo exterior.**
 
-### ¿Qué Puedes Conectar con MCP?
-
-- 🔍 **Búsqueda Web** (Tavily, Google)
-- 💬 **Comunicación** (Slack, Teams)
-- 📊 **Bases de Datos** (PostgreSQL, MongoDB)
-- 🔧 **APIs** (GitHub, Jira, cualquier API REST)
-- 📁 **Almacenamiento** (S3, Google Drive)
-- 🤖 **Automatización** (Zapier, n8n)
-
-**En este lab usaremos Tavily, pero el concepto aplica para cualquier herramienta.**
-
----
-
-## 💡 ¿Por Qué MCP es un Game-Changer?
-
-### El Problema Sin MCP
-```
-Usuario: "¿Cuánto cuesta GitHub Copilot Enterprise?"
-Bob: "Según mis datos de entrenamiento de [fecha antigua]..."
-```
-❌ Información desactualizada
-❌ No puede verificar precios actuales
-❌ Limitado a conocimiento estático
-
-### La Solución Con MCP
-```
-Usuario: "¿Cuánto cuesta GitHub Copilot Enterprise?"
-Bob: [Busca en Tavily] "Según la página oficial (actualizada hoy)..."
-```
-✅ Información en tiempo real
-✅ Fuentes verificables
-✅ Conocimiento dinámico
-
-**Esto significa que Bob puede:**
-- 🌐 Buscar información actualizada mientras trabajas
-- 📊 Verificar datos en tiempo real
-- 🔗 Conectarse con cualquier herramienta externa
-- 🤖 Automatizar tareas que requieren datos externos
+En este lab:
+- **Bob** = Tu asistente de IA
+- **MCP** = El conector/traductor
+- **Tavily** = La herramienta externa de búsqueda
 
 ## 🔍 ¿Qué es Tavily?
 
 **Tavily** es una API de búsqueda optimizada para IA que:
 - 🎯 Devuelve resultados relevantes y estructurados
 - ⚡ Es más rápida que Google Search API
-- 💰 Tiene un tier gratuito generoso
-- 🤖 Está diseñada específicamente para LLMs
+- 💰 Tiene un tier gratuito generoso (1,000 búsquedas/mes)
+- 🤖 Está diseñada específicamente para asistentes de IA
 
-### Casos de Uso
+## 🚀 Configuración Paso a Paso
 
-1. **Investigación en tiempo real:** Precios actuales, noticias, tendencias
-2. **Verificación de hechos:** Validar información
-3. **Análisis competitivo:** Comparar productos/servicios
-4. **Documentación actualizada:** Buscar APIs, frameworks
-5. **Datos de mercado:** Estadísticas, reportes
-
-## 🚀 Ejercicio Práctico
-
-### Paso 1: Obtener API Key de Tavily
+### Paso 1: Obtener tu API Key de Tavily
 
 **1. Visita Tavily:**
 ```
@@ -113,8 +65,8 @@ https://www.tavily.com
 ```
 
 **2. Crea una cuenta gratuita:**
-- Click en "Sign Up"
-- Usa tu email corporativo o personal
+- Haz clic en "Sign Up"
+- Usa tu email personal
 - Verifica tu email
 
 ![Tavily Signup](../assets/lab5-tavily-signup.png)
@@ -126,110 +78,69 @@ https://www.tavily.com
 
 ![Tavily API Key](../assets/lab5-tavily-apikey.png)
 
-**4. Verifica el tier gratuito:**
-```
-✅ 1,000 búsquedas/mes gratis
-✅ Sin tarjeta de crédito requerida
-✅ Acceso completo a la API
-```
-
-### Paso 2: Configurar Variables de Entorno
-
-Vamos a crear un archivo `.env` para almacenar la API key de forma segura.
-
-**1. Crea el archivo `.env`:**
-
-```bash
-cd lab-5-mcp-tavily
-touch .env
-```
-
-**2. Agrega tu API key:**
-
-```env
-# Tavily Search API
-TAVILY_API_KEY=tvly-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-
-# Configuración opcional
-TAVILY_MAX_RESULTS=5
-TAVILY_SEARCH_DEPTH=advanced
-```
-
-**3. Crea `.env.example` (sin la key real):**
-
-```env
-# Tavily Search API
-TAVILY_API_KEY=your_tavily_api_key_here
-
-# Configuración opcional
-TAVILY_MAX_RESULTS=5
-TAVILY_SEARCH_DEPTH=advanced
-```
-
-**4. Agrega `.env` a `.gitignore`:**
-
-```bash
-echo ".env" >> .gitignore
-```
-
-![Environment Setup](../assets/lab5-env-setup.png)
-
-### Paso 3: Configurar MCP en Bob
+### Paso 2: Configurar MCP en IBM Bob
 
 Ahora vamos a configurar Bob para usar Tavily a través de MCP.
 
-**1. Abre la configuración de la IDE de Bob:**
+**1. Abre IBM Bob en VS Code**
 
-Ve a Preferencias → Configuración en el menú de la IDE.
+**2. Abre el menú de tres puntos (⋮) en la parte superior derecha**
 
-**2. Busca la sección MCP y agrega la configuración:**
+**3. Selecciona "MCP Server"**
+
+![MCP Settings](../assets/MCP_Ajustes.png)
+
+**4. Haz clic en "Edit global MCP"**
+
+Esto abrirá el archivo de configuración de MCP.
+
+**5. Pega esta configuración:**
+
 ```json
 {
-  "bob.mcp.servers": {
+  "mcpServers": {
     "tavily": {
       "command": "npx",
-      "args": [
-        "-y",
-        "@modelcontextprotocol/server-tavily"
-      ],
+      "args": ["-y", "tavily-mcp@latest"],
       "env": {
-        "TAVILY_API_KEY": "${env:TAVILY_API_KEY}"
+        "TAVILY_API_KEY": "PEGA_TU_API_KEY_DE_TAVILY_AQUI"
       }
     }
   }
 }
 ```
 
-![MCP Configuration](../assets/lab5-mcp-config.png)
+![Código de Configuración Tavily](../assets/Codigo_Tavily.png)
 
-**3. Reinicia la IDE de Bob:**
+**6. Reemplaza el placeholder con tu API key real:**
 
-Simplemente reinicia la aplicación.
+Cambia `PEGA_TU_API_KEY_DE_TAVILY_AQUI` por la API key que copiaste de Tavily.
 
-**4. Verifica la conexión:**
+**7. Guarda el archivo** (Cmd+S o Ctrl+S)
 
-Verifica el estado de MCP en la configuración de Bob.
+**8. Reinicia VS Code / IBM Bob**
 
-Deberías ver:
-```
-✅ Tavily MCP Server: Connected
-```
+Cierra y vuelve a abrir VS Code para que los cambios surtan efecto.
 
-### Paso 4: Probar la Integración
+![Tavily Activado](../assets/Tavily_Activado.png)
 
-Vamos a probar que Bob puede buscar en la web usando Tavily.
+> **✅ Verificación:** Después de reiniciar, deberías ver Tavily disponible en las herramientas MCP de Bob.
 
-**1. Cambia a Advance Mode:**
+### Paso 3: Probar la Conexión
 
-Haz clic en el selector de modos de Bob ubicado en la parte superior derecha de la ventana y selecciona **🚀 Advance**.
+Vamos a verificar que Bob puede buscar en la web usando Tavily.
 
-> **Nota:** Solo Advance Mode puede usar MCP tools.
+**1. Cambia a Advanced Mode:**
+
+Haz clic en el selector de modos de Bob (parte superior derecha) y selecciona **🛠️ Advanced**.
+
+> **Nota:** Solo Advanced Mode puede usar herramientas MCP.
 
 **2. Abre el chat de Bob y prueba:**
 
 ```
-Busca en la web la información más reciente sobre los 
-precios de GitHub Copilot Enterprise.
+Busca en la web la información más reciente sobre 
+los precios de GitHub Copilot Enterprise.
 
 Necesito:
 1. Precio por usuario/mes
@@ -244,270 +155,55 @@ Necesito:
 - Cita las fuentes
 - Estructura la respuesta
 
-![Tavily Search Results](../assets/lab5-search-results.png)
-
-**3. Prueba una búsqueda más compleja:**
+**3. Prueba otra búsqueda:**
 
 ```
-Busca y compara los precios actuales de:
-- GitHub Copilot Enterprise
-- Cursor Team Plan
-- Claude Code Team
-
-Para cada uno, necesito:
-- Precio base
-- Costo por token/request adicional
-- Límites incluidos
-- Fuente de la información
+¿Cuáles son las últimas vulnerabilidades de seguridad 
+en Node.js 20.x?
 ```
 
-### Paso 5: Combinar MCP con Modo Personalizado
+## ⚠️ Advertencia de Seguridad Importante
 
-Ahora viene la parte poderosa: combinar nuestro modo "Pricing Comparison Expert" con MCP.
+**NO subas ni hagas commit de tu API key real a GitHub.**
 
-**1. Activa el modo personalizado:**
+- La API key debe usarse solo localmente
+- Nunca compartas tu API key en repositorios públicos
+- Si la expones accidentalmente, revócala inmediatamente y genera una nueva
 
-Haz clic en el selector de modos de Bob ubicado en la parte superior derecha de la ventana y selecciona **Pricing Comparison Expert**.
+## 💡 Qué Puedes Hacer con MCP
 
-**2. Verifica que MCP esté habilitado:**
+MCP no es solo para búsqueda web. Puedes conectar Bob a:
 
-En el archivo `bob-custom-modes.yaml`, asegúrate que el modo tenga:
-```yaml
-groups:
-  - mcp  # ✅ Esto habilita MCP
-```
+- 🔍 **Búsqueda Web** (Tavily, Google)
+- 💬 **Comunicación** (Slack, Teams)
+- 📊 **Bases de Datos** (PostgreSQL, MongoDB)
+- 🔧 **APIs** (GitHub, Jira, cualquier API REST)
+- 📁 **Almacenamiento** (S3, Google Drive)
 
-**3. Usa el modo con búsqueda web:**
+**En este lab usamos Tavily, pero el concepto aplica para cualquier herramienta.**
 
-```
-Crea una comparación de precios actualizada entre 
-IBM Bob Enterprise y Cursor Team para un equipo de 
-30 desarrolladores.
+## 🎯 Puntos Clave para Recordar
 
-Usa búsqueda web para obtener los precios más recientes 
-y genera un documento ejecutivo con:
+1. **MCP conecta Bob con herramientas externas** - Como un adaptador universal
+2. **Tavily proporciona búsqueda web en tiempo real** - Información actualizada, no solo datos de entrenamiento
+3. **Solo Advanced Mode puede usar MCP** - Cambia de modo cuando lo necesites
+4. **Protege tus API keys** - Nunca las subas a Git
+5. **El tier gratuito es generoso** - 1,000 búsquedas/mes para probar
 
-1. Comparación de costos (mensual y anual)
-2. Análisis de características
-3. Cálculo de ROI
-4. Recomendación
-5. Fuentes de información
-```
 
-**🎯 Observa cómo el modo:**
-- Usa su conocimiento especializado (del roleDefinition)
-- Busca información actualizada (con Tavily MCP)
-- Combina ambas fuentes
-- Genera un análisis completo
+## 🎉 Lo Que Acabas de Lograr
 
-![Mode + MCP](../assets/lab5-mode-mcp.png)
+En solo 10 minutos:
+1. ✅ Aprendiste qué es MCP y por qué es importante
+2. ✅ Configuraste Tavily Search API
+3. ✅ Conectaste Bob con una herramienta externa
+4. ✅ Realizaste búsquedas web en tiempo real desde Bob
 
-### Paso 6: Casos de Uso Avanzados
+**Tiempo sin Bob:** Requeriría investigación manual e integración
+**Tiempo con Bob + MCP:** 10 minutos
+**Beneficio:** Bob ahora tiene acceso a información en tiempo real
 
-**Caso 1: Investigación de Vulnerabilidades**
-
-```
-Busca información sobre las vulnerabilidades CVE más 
-recientes en Node.js y Express.js.
-
-Para cada una:
-- CVE ID
-- Severidad
-- Descripción
-- Versiones afectadas
-- Remediación
-- Fecha de publicación
-```
-
-**Caso 2: Análisis de Tendencias**
-
-```
-Busca las tendencias actuales en desarrollo de IA:
-- Frameworks más populares
-- Nuevas herramientas
-- Mejores prácticas emergentes
-- Estadísticas de adopción
-```
-
-**Caso 3: Documentación Actualizada**
-
-```
-Busca la documentación más reciente de la API de 
-OpenAI GPT-4 Turbo, específicamente:
-- Límites de tokens
-- Precios
-- Nuevas características
-- Ejemplos de uso
-```
-
-## 🛠️ Crear Tu Propia Integración MCP
-
-Puedes crear integraciones MCP personalizadas para cualquier herramienta.
-
-### Ejemplo: Integración con Slack
-
-**1. Crea el servidor MCP:**
-
-```javascript
-// mcp-slack-server.js
-import { Server } from '@modelcontextprotocol/sdk/server/index.js';
-import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
-import { WebClient } from '@slack/web-api';
-
-const slack = new WebClient(process.env.SLACK_TOKEN);
-
-const server = new Server({
-  name: 'slack-mcp-server',
-  version: '1.0.0',
-});
-
-server.setRequestHandler('tools/list', async () => ({
-  tools: [
-    {
-      name: 'send_slack_message',
-      description: 'Send a message to a Slack channel',
-      inputSchema: {
-        type: 'object',
-        properties: {
-          channel: { type: 'string' },
-          message: { type: 'string' },
-        },
-        required: ['channel', 'message'],
-      },
-    },
-  ],
-}));
-
-server.setRequestHandler('tools/call', async (request) => {
-  if (request.params.name === 'send_slack_message') {
-    const { channel, message } = request.params.arguments;
-    await slack.chat.postMessage({ channel, text: message });
-    return { content: [{ type: 'text', text: 'Message sent!' }] };
-  }
-});
-
-const transport = new StdioServerTransport();
-await server.connect(transport);
-```
-
-**2. Configura en Bob:**
-
-```json
-{
-  "bob.mcp.servers": {
-    "slack": {
-      "command": "node",
-      "args": ["mcp-slack-server.js"],
-      "env": {
-        "SLACK_TOKEN": "${env:SLACK_TOKEN}"
-      }
-    }
-  }
-}
-```
-
-## 📊 Comparación de Integraciones
-
-| Herramienta | Bob + MCP | Competencia |
-|-------------|-----------|-------------|
-| **Tavily Search** | ✅ Nativa | ❌ |
-| **Slack** | ✅ Posible | ⚠️ Limitada |
-| **Jira** | ✅ Posible | ⚠️ Limitada |
-| **GitHub** | ✅ Nativa | ✅ Nativa |
-| **Databases** | ✅ Posible | ❌ |
-| **Custom APIs** | ✅ Ilimitado | ❌ |
-
-## 🎓 Ejercicios Desafío
-
-### Desafío 1: Multi-Source Research
-```
-Usa Tavily para buscar información de múltiples fuentes 
-sobre un tema técnico y genera un reporte consolidado 
-con referencias.
-```
-
-### Desafío 2: Real-Time Pricing Dashboard
-```
-Crea un modo personalizado que:
-1. Busca precios actuales de competidores
-2. Calcula comparaciones
-3. Genera un dashboard en Markdown
-4. Se actualiza automáticamente
-```
-
-### Desafío 3: Security Intelligence
-```
-Crea un modo que:
-1. Busca CVEs recientes
-2. Analiza el código del proyecto
-3. Identifica si estás afectado
-4. Sugiere actualizaciones
-```
-
-## 💡 Mejores Prácticas MCP
-
-### ✅ DO (Hacer)
-
-1. **Usa variables de entorno para API keys**
-   ```env
-   TAVILY_API_KEY=your_key_here
-   ```
-
-2. **Maneja errores de red**
-   ```javascript
-   try {
-     const result = await tavily.search(query);
-   } catch (error) {
-     // Handle gracefully
-   }
-   ```
-
-3. **Limita el número de resultados**
-   ```javascript
-   maxResults: 5  // No sobrecargues el contexto
-   ```
-
-4. **Cita las fuentes**
-   ```markdown
-   Según [Fuente](url), el precio es...
-   ```
-
-5. **Cachea resultados cuando sea apropiado**
-
-### ❌ DON'T (No Hacer)
-
-1. **No expongas API keys en el código**
-2. **No hagas búsquedas innecesarias**
-3. **No confíes ciegamente en los resultados**
-4. **No ignores los límites de rate**
-5. **No olvides validar las respuestas**
-
-## 🔒 Seguridad
-
-### Protege tus API Keys
-
-```bash
-# .gitignore
-.env
-.env.local
-*.key
-secrets/
-```
-
-### Usa Secrets Management
-
-```bash
-# Para producción
-export TAVILY_API_KEY=$(aws secretsmanager get-secret-value ...)
-```
-
-### Valida Inputs
-
-```javascript
-if (!isValidQuery(query)) {
-  throw new Error('Invalid search query');
-}
-```
+---
 
 ## 🔄 Próximos Pasos
 
@@ -523,36 +219,31 @@ if (!isValidQuery(query)) {
 **Continúa aprendiendo:**
 - [Documentación Completa de Bob](https://bob.ibm.com/docs)
 - [Marketplace de Modos](https://bob.ibm.com/marketplace)
-- [MCP Protocol Spec](https://modelcontextprotocol.io)
-- [Comunidad en Discord](https://discord.gg/bob-ai)
+- [Especificación del Protocolo MCP](https://modelcontextprotocol.io)
 
 ## 📚 Recursos Adicionales
 
 ### MCP
-- [MCP Documentation](https://modelcontextprotocol.io/docs)
-- [MCP SDK](https://github.com/modelcontextprotocol/sdk)
-- [MCP Servers](https://github.com/modelcontextprotocol/servers)
+- [Documentación de MCP](https://modelcontextprotocol.io/docs)
+- [Servidores MCP](https://github.com/modelcontextprotocol/servers)
 
 ### Tavily
-- [Tavily Documentation](https://docs.tavily.com)
-- [Tavily API Reference](https://docs.tavily.com/api-reference)
-- [Tavily Pricing](https://www.tavily.com/pricing)
+- [Documentación de Tavily](https://docs.tavily.com)
+- [Referencia de API de Tavily](https://docs.tavily.com/api-reference)
 
 ### Bob
-- [Bob MCP Guide](https://bob.ibm.com/docs/mcp)
-- [Creating MCP Servers](https://bob.ibm.com/docs/mcp/creating-servers)
-- [MCP Best Practices](https://bob.ibm.com/docs/mcp/best-practices)
+- [Guía de MCP en Bob](https://bob.ibm.com/docs/mcp)
+- [Mejores Prácticas de MCP](https://bob.ibm.com/docs/mcp/best-practices)
 
 ## 💬 ¿Preguntas?
 
 - Pregúntale a Bob: "Explícame más sobre MCP"
 - [FAQ de MCP](https://bob.ibm.com/docs/faq/mcp)
-- [Discord - Canal #mcp](https://discord.gg/bob-ai)
 
 ---
 
 <div align="center">
-  <p><strong>⏱️ Tiempo estimado completado: 12 minutos</strong></p>
+  <p><strong>⏱️ Tiempo estimado completado: 10 minutos</strong></p>
   <p><strong>🎉 ¡Felicitaciones! Has completado todos los laboratorios</strong></p>
   <p><a href="../README.md">← Volver al inicio</a></p>
 </div>
