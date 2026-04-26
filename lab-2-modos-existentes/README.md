@@ -9,7 +9,7 @@
 
 **Duración:** 12 minutos  
 **Dificultad:** ⭐⭐ Intermedio  
-**Modos de Bob:** Code (💻), Plan (📋), Ask (❓)
+**Modos de Bob:** Ask (❓), Plan (📋), Code (💻), Advanced (🛠️), Orchestrator (🔀)
 
 ## 🎯 Objetivos de Aprendizaje
 
@@ -23,7 +23,7 @@ Al finalizar este laboratorio, serás capaz de:
 
 ## 🎭 Los Modos de Bob - Tu Equipo de Expertos
 
-Imagina que Bob es como tener 5 expertos diferentes en tu equipo:
+Imagina que Bob es como tener 5 expertos diferentes en tu equipo, cada uno especializado en una tarea específica:
 
 ```mermaid
 graph LR
@@ -31,17 +31,112 @@ graph LR
     B -->|Entender código| C[❓ Ask Mode]
     B -->|Diseñar solución| D[📋 Plan Mode]
     B -->|Escribir código| E[💻 Code Mode]
-    B -->|Delegar tareas| F[🎯 Orchestrator]
-    B -->|Herramientas externas| G[🚀 Advance Mode]
+    B -->|Herramientas avanzadas| F[🛠️ Advanced Mode]
+    B -->|Coordinar tareas complejas| G[🔀 Orchestrator Mode]
 ```
 
-| Modo | Cuándo Usarlo | Ejemplo |
-|------|---------------|---------|
-| ❓ **Ask** | Necesitas entender algo | "¿Cómo funciona este módulo?" |
-| 📋 **Plan** | Necesitas diseñar | "Diseña un sistema de pagos" |
-| 💻 **Code** | Necesitas implementar | "Crea el modelo User" |
-| 🎯 **Orchestrator** | Tareas complejas multi-paso | "Implementa todo el sistema de pagos" |
-| 🚀 **Advance** | Necesitas herramientas externas | "Busca precios en la web" |
+### 📊 Tabla Comparativa de Modos
+
+| Modo | Cuándo Usarlo | Ejemplo de Uso | Herramientas Disponibles |
+|------|---------------|----------------|--------------------------|
+| ❓ **Ask** | Necesitas entender algo o hacer preguntas | "¿Cómo funciona este módulo de autenticación?" | Lectura de archivos, análisis de código |
+| 📋 **Plan** | Necesitas diseñar o planificar una solución | "Diseña la arquitectura de un sistema de pagos" | Diagramas, análisis de requisitos |
+| 💻 **Code** | Necesitas implementar código | "Crea el modelo User con validaciones" | Lectura/escritura de archivos, ejecución de comandos |
+| 🛠️ **Advanced** | Necesitas herramientas externas (MCP, Browser, Skills) | "Busca las mejores prácticas de seguridad en la web" | Todo lo de Code + MCP + Browser + Skills |
+| 🔀 **Orchestrator** | Proyectos complejos que requieren múltiples modos | "Implementa un sistema completo de e-commerce" | Delegación de tareas a otros modos |
+
+### 🔍 Descripción Detallada de Cada Modo
+
+#### ❓ Ask Mode - El Consultor
+**Propósito:** Responder preguntas y explicar código sin modificarlo.
+
+**Características:**
+- Analiza código existente
+- Explica conceptos y arquitecturas
+- Identifica problemas potenciales
+- Sugiere mejoras sin implementarlas
+
+**Cuándo usar:**
+- Necesitas entender código legacy
+- Quieres revisar la lógica de negocio
+- Buscas explicaciones sobre frameworks o librerías
+
+#### 📋 Plan Mode - El Arquitecto
+**Propósito:** Diseñar soluciones antes de implementarlas.
+
+**Características:**
+- Crea diagramas de arquitectura
+- Analiza requisitos y casos de uso
+- Propone múltiples alternativas
+- Considera seguridad y escalabilidad
+
+**Cuándo usar:**
+- Antes de comenzar un proyecto nuevo
+- Para refactorizar sistemas complejos
+- Cuando necesitas documentar arquitectura
+
+#### 💻 Code Mode - El Implementador
+**Propósito:** Escribir, modificar y refactorizar código.
+
+**Características:**
+- Implementa funcionalidades completas
+- Sigue mejores prácticas automáticamente
+- Aplica cambios de forma incremental
+- Espera confirmación antes de modificar archivos
+
+**Cuándo usar:**
+- Implementar features nuevas
+- Corregir bugs
+- Refactorizar código existente
+- Crear archivos y estructuras de proyecto
+
+#### 🛠️ Advanced Mode - El Especialista con Superpoderes
+**Propósito:** Desarrollo con acceso a herramientas externas avanzadas.
+
+**Características:**
+- **Todo lo de Code Mode** +
+- **MCP (Model Context Protocol):** Integración con servicios externos
+- **Browser:** Búsqueda web en tiempo real
+- **Skills:** Capacidades extendidas personalizadas
+
+**Cuándo usar:**
+- Necesitas buscar información actualizada en la web
+- Requieres integración con APIs externas vía MCP
+- Tareas que necesitan capacidades más allá del código local
+
+**Ejemplo de uso avanzado:**
+```
+"Busca en la web las últimas vulnerabilidades de seguridad
+para Node.js 20.x y actualiza nuestras dependencias en package.json"
+```
+
+#### 🔀 Orchestrator Mode - El Director de Proyecto
+**Propósito:** Coordinar tareas complejas delegando a modos especializados.
+
+**Características:**
+- Divide proyectos grandes en subtareas
+- Delega cada subtarea al modo más apropiado
+- Mantiene el contexto entre subtareas
+- Coordina el flujo de trabajo completo
+- Sintetiza resultados de múltiples modos
+
+**Cuándo usar:**
+- Proyectos que requieren múltiples fases (diseño + implementación + testing)
+- Tareas que abarcan diferentes dominios de expertise
+- Cuando necesitas un workflow automatizado complejo
+
+**Ejemplo de flujo Orchestrator:**
+```
+Tarea: "Implementa un sistema completo de autenticación con OAuth"
+
+Orchestrator divide en:
+1. Plan Mode → Diseña la arquitectura de autenticación
+2. Code Mode → Implementa los modelos y controladores
+3. Advanced Mode → Busca las mejores librerías OAuth en la web
+4. Code Mode → Integra la librería seleccionada
+5. Ask Mode → Revisa la seguridad de la implementación
+6. Code Mode → Aplica las mejoras de seguridad sugeridas
+```
 
 **Regla de oro:** Cambia de modo según lo que necesites hacer, no uses un solo modo para todo.
 
@@ -327,57 +422,216 @@ ejercicio-carrito/
 
 ---
 
-## 🎓 Ejercicio Desafío (Opcional)
+## 🎓 Ejercicios Desafío (Opcional)
 
-Si terminas antes de tiempo, intenta estos desafíos:
+Si terminas antes de tiempo, intenta estos desafíos que te ayudarán a dominar los modos más avanzados:
 
-### Desafío 1: Workflow Completo
+### Desafío 1: Workflow Completo con 3 Modos
+**Objetivo:** Implementar un sistema de wishlist (lista de deseos)
+
 ```
-Usa los 3 modos (Plan → Code → Ask) para implementar
-un sistema de wishlist (lista de deseos):
+Flujo de trabajo:
+1. Plan Mode: Diseña la arquitectura completa
+   - Modelo de datos
+   - Endpoints necesarios
+   - Relaciones con User y Product
 
-1. Plan Mode: Diseña la arquitectura
 2. Code Mode: Implementa el código
+   - Modelo Wishlist
+   - Controlador wishlistController
+   - Rutas de la API
+
 3. Ask Mode: Analiza y sugiere mejoras
-4. Code Mode: Aplica las mejoras
+   - Revisa la seguridad
+   - Identifica optimizaciones
+
+4. Code Mode: Aplica las mejoras sugeridas
 ```
 
 ### Desafío 2: Refactoring con Modos
+**Objetivo:** Mejorar la seguridad del código existente
+
 ```
+Flujo de trabajo:
 1. Ask Mode: Analiza el código de authController.js
-2. Plan Mode: Diseña un refactoring para mejorar la seguridad
+   - Identifica vulnerabilidades
+   - Sugiere mejoras de seguridad
+
+2. Plan Mode: Diseña un refactoring completo
+   - Propón nueva arquitectura más segura
+   - Considera mejores prácticas
+
 3. Code Mode: Implementa las mejoras
+   - Aplica cambios de seguridad
+   - Refactoriza el código
+
 4. Ask Mode: Verifica que todo esté correcto
+   - Confirma que se corrigieron las vulnerabilidades
 ```
 
 ### Desafío 3: Documentación Multi-Modo
+**Objetivo:** Crear documentación completa del proyecto
+
 ```
+Flujo de trabajo:
 1. Ask Mode: Analiza toda la API
+   - Entiende cada endpoint
+   - Identifica funcionalidades
+
 2. Plan Mode: Diseña la estructura de documentación
+   - Organización del README
+   - Secciones necesarias
+   - Ejemplos a incluir
+
 3. Code Mode: Genera el README.md y JSDoc
+   - Crea documentación completa
+   - Agrega comentarios JSDoc
 ```
+
+### 🛠️ Desafío 4: Uso de Advanced Mode (Avanzado)
+**Objetivo:** Explorar capacidades extendidas con herramientas externas
+
+**Escenario:** Necesitas implementar un sistema de notificaciones que use las mejores prácticas actuales.
+
+```
+Tarea para Advanced Mode:
+"Busca en la web las mejores prácticas para implementar
+un sistema de notificaciones en tiempo real con Node.js en 2026.
+Luego, implementa un servicio de notificaciones siguiendo
+esas mejores prácticas, incluyendo:
+- WebSockets o Server-Sent Events
+- Persistencia de notificaciones
+- Sistema de prioridades
+- Notificaciones push"
+```
+
+**¿Por qué usar Advanced Mode aquí?**
+- Necesitas información actualizada de la web (Browser)
+- Podrías integrar servicios externos vía MCP
+- Requieres implementar código basado en investigación actual
+
+**Flujo esperado:**
+1. Advanced Mode busca información en la web
+2. Advanced Mode analiza las mejores opciones
+3. Advanced Mode implementa la solución
+4. Ask Mode revisa la implementación
+
+### 🔀 Desafío 5: Orchestrator Mode (Experto)
+**Objetivo:** Coordinar un proyecto completo usando múltiples modos
+
+**Escenario:** Implementar un sistema completo de autenticación con OAuth 2.0
+
+```
+Tarea para Orchestrator Mode:
+"Implementa un sistema completo de autenticación OAuth 2.0
+para nuestra API, incluyendo:
+- Registro e inicio de sesión tradicional
+- Autenticación con Google y GitHub
+- Refresh tokens
+- Rate limiting
+- Documentación completa"
+```
+
+**¿Cómo funcionaría Orchestrator?**
+
+Orchestrator dividiría la tarea en subtareas y delegaría:
+
+```
+Subtarea 1 → Plan Mode:
+"Diseña la arquitectura completa del sistema de autenticación OAuth 2.0"
+
+Subtarea 2 → Advanced Mode:
+"Busca las mejores librerías de OAuth para Node.js y compara
+passport.js vs otras alternativas"
+
+Subtarea 3 → Code Mode:
+"Implementa el modelo User con campos para OAuth (googleId, githubId, etc.)"
+
+Subtarea 4 → Code Mode:
+"Implementa los controladores de autenticación con la librería seleccionada"
+
+Subtarea 5 → Code Mode:
+"Implementa el sistema de refresh tokens"
+
+Subtarea 6 → Ask Mode:
+"Analiza la seguridad de la implementación OAuth y sugiere mejoras"
+
+Subtarea 7 → Code Mode:
+"Aplica las mejoras de seguridad sugeridas"
+
+Subtarea 8 → Code Mode:
+"Implementa rate limiting en los endpoints de autenticación"
+
+Subtarea 9 → Plan Mode:
+"Diseña la estructura de documentación para el sistema OAuth"
+
+Subtarea 10 → Code Mode:
+"Genera la documentación completa con ejemplos de uso"
+```
+
+**Resultado final:** Un sistema completo implementado con la coordinación de múltiples modos especializados.
+
+### 💡 Tips para los Desafíos Avanzados
+
+**Para Advanced Mode:**
+- Usa cuando necesites información externa o actualizada
+- Aprovecha el Browser para investigar mejores prácticas
+- Considera MCP para integraciones con servicios externos
+- Es como Code Mode pero con superpoderes
+
+**Para Orchestrator Mode:**
+- Úsalo para proyectos que requieren múltiples fases
+- Deja que Orchestrator decida qué modo usar para cada subtarea
+- Confía en su capacidad de mantener contexto entre subtareas
+- Es ideal para proyectos grandes y complejos
+- No necesitas cambiar de modo manualmente, Orchestrator lo hace por ti
+
+**Diferencia clave:**
+- **Advanced Mode:** Tú trabajas directamente con herramientas avanzadas
+- **Orchestrator Mode:** Delega el trabajo a otros modos automáticamente
 
 ## 🎯 Puntos Clave para Recordar
 
-1. **Cada modo tiene un propósito:** No uses Code Mode para planificar ni Plan Mode para implementar
-2. **Cambia de modo según la tarea:** Es rápido y mejora la calidad del resultado
-3. **Los modos mantienen contexto:** Puedes referenciar conversaciones anteriores
-4. **Code Mode espera confirmación:** Revisa los cambios antes de aplicarlos
+1. **Cada modo tiene un propósito específico:** No uses Code Mode para planificar ni Plan Mode para implementar
+2. **Cambia de modo según la tarea:** Es rápido y mejora significativamente la calidad del resultado
+3. **Los modos mantienen contexto:** Puedes referenciar conversaciones anteriores entre modos
+4. **Code Mode espera confirmación:** Siempre revisa los cambios antes de aplicarlos
 5. **Ask Mode es tu consultor:** Úsalo para entender código antes de modificarlo
+6. **Advanced Mode para tareas complejas:** Cuando necesites herramientas externas (Browser, MCP, Skills)
+7. **Orchestrator para proyectos grandes:** Deja que coordine automáticamente múltiples modos
 
 ## 💡 Mejores Prácticas
 
 ### ✅ DO (Hacer)
-- Usa Plan Mode antes de escribir código complejo
-- Usa Ask Mode para entender código existente
-- Cambia de modo cuando cambies de tipo de tarea
-- Lee las sugerencias de cada modo cuidadosamente
+- **Usa Plan Mode antes de escribir código complejo** - Diseñar primero ahorra tiempo
+- **Usa Ask Mode para entender código existente** - Antes de modificar, entiende
+- **Cambia de modo cuando cambies de tipo de tarea** - Cada modo está optimizado
+- **Lee las sugerencias de cada modo cuidadosamente** - Contienen insights valiosos
+- **Usa Advanced Mode cuando necesites información externa** - Browser y MCP son poderosos
+- **Usa Orchestrator para proyectos multi-fase** - Deja que coordine el workflow
+- **Itera entre modos** - Plan → Code → Ask → Code es un flujo natural
 
 ### ❌ DON'T (No Hacer)
-- No uses Code Mode para hacer preguntas de análisis (usa Ask Mode)
-- No ignores las sugerencias de Ask Mode
-- No implementes sin planificar primero (usa Plan Mode)
-- No uses un solo modo para todo
+- **No uses Code Mode para hacer preguntas de análisis** - Usa Ask Mode
+- **No ignores las sugerencias de Ask Mode** - Suelen identificar problemas importantes
+- **No implementes sin planificar primero** - Usa Plan Mode para proyectos complejos
+- **No uses un solo modo para todo** - Aprovecha la especialización de cada modo
+- **No uses Advanced Mode si Code Mode es suficiente** - Usa la herramienta adecuada
+- **No intentes coordinar manualmente lo que Orchestrator puede hacer** - Delega tareas complejas
+
+## 🔄 Comparación: Cuándo Usar Cada Modo
+
+| Situación | Modo Recomendado | Por Qué |
+|-----------|------------------|---------|
+| "¿Cómo funciona este código?" | ❓ Ask | Análisis sin modificación |
+| "Diseña un sistema de pagos" | 📋 Plan | Arquitectura y diseño |
+| "Implementa el modelo User" | 💻 Code | Escritura de código |
+| "Busca mejores prácticas en la web" | 🛠️ Advanced | Necesita Browser |
+| "Implementa OAuth completo" | 🔀 Orchestrator | Proyecto multi-fase |
+| "Integra con API externa" | 🛠️ Advanced | Necesita MCP |
+| "Refactoriza este módulo" | 💻 Code | Modificación de código |
+| "Analiza vulnerabilidades" | ❓ Ask | Análisis de seguridad |
+| "Crea documentación completa" | 🔀 Orchestrator | Requiere múltiples modos |
 
 ## 🔄 Próximos Pasos
 
