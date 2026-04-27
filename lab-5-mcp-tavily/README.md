@@ -118,13 +118,13 @@ Cambia `PEGA_TU_API_KEY_DE_TAVILY_AQUI` por la API key que copiaste de Tavily.
 
 **7. Guarda el archivo** (Cmd+S o Ctrl+S)
 
-**8. Reinicia VS Code / IBM Bob**
+**8. Apreta el boton de recargar al lado del buscador**
 
-Cierra y vuelve a abrir VS Code para que los cambios surtan efecto.
+Con eso ya debería salir activo el MCP de Tavily.
 
 ![Tavily Activado](../assets/Tavily_Activado.png)
 
-> **✅ Verificación:** Después de reiniciar, deberías ver Tavily disponible en las herramientas MCP de Bob.
+> **✅ Verificación:** Después de recargar, deberías ver Tavily disponible en las herramientas MCP de Bob.
 
 ### Paso 3: Probar la Conexión
 
