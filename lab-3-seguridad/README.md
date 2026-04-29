@@ -4,7 +4,7 @@
 > - Presiona `Cmd + Shift + V` (Mac) o `Ctrl + Shift + V` (Windows/Linux)
 > - O haz clic derecho en este archivo y selecciona "Open Preview"
 
-![Security Banner](../assets/lab3-security.png)
+![Security Banner](../assets/lab3_bob.png)
 
 **Duración:** 10 minutos  
 **Dificultad:** ⭐⭐ Intermedio  

@@ -5,7 +5,7 @@
 > - O haz clic derecho en este archivo y selecciona "Open Preview"
 > - Esto te permitirá ver las imágenes, diagramas y formato correctamente
 
-![MCP Tavily Banner](../assets/lab5-mcp-tavily.png)
+![MCP Tavily Banner](../assets/lab5_bob.png)
 
 **Duración:** 10 minutos  
 **Dificultad:** ⭐⭐⭐ Avanzado  

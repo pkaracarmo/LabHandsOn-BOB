@@ -154,7 +154,7 @@ Primero, vamos a usar **Plan Mode** para diseñar la arquitectura de nuestro car
 
 Haz clic en el selector de modos de Bob ubicado en la parte superior derecha de la ventana y selecciona **📋 Plan Mode**.
 
-![Activar Plan Mode](../assets/lab2-plan-mode.png)
+![Activar Plan Mode](../assets/lab2_bob.png)
 
 **2. Abre el chat de Bob y pregunta:**
 

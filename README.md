@@ -5,7 +5,7 @@
 > - O haz clic derecho en este archivo y selecciona "Open Preview"
 > - Esto te permitirá ver las imágenes, diagramas y formato correctamente
 
-![Bob Banner](./assets/bob-banner.png)
+![Bob Banner](./assets/banner_bob.png)
 
 Bienvenido al laboratorio práctico de **IBM Bob**, el asistente de IA que revoluciona la forma en que desarrollamos software. En este hands-on de 60 minutos, descubrirás por qué Bob se destaca de la competencia y cómo puede transformar tu flujo de trabajo.
 

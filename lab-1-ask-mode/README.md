@@ -5,7 +5,7 @@
 > - O haz clic derecho en este archivo y selecciona "Open Preview"
 > - Esto te permitirá ver las imágenes, diagramas y formato correctamente
 
-![Ask Mode Banner](../assets/lab1-ask-mode.png)
+![Ask Mode Banner](../assets/lab1_bob.png)
 
 **Duración:** 8 minutos  
 **Dificultad:** ⭐ Principiante  

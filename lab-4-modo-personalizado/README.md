@@ -5,7 +5,7 @@
 > - O haz clic derecho en este archivo y selecciona "Open Preview"
 > - Esto te permitirá ver las imágenes, diagramas y formato correctamente
 
-![Custom Mode Banner](../assets/lab4-custom-mode.png)
+![Custom Mode Banner](../assets/lab4_bob.png)
 
 **Duración:** 12 minutos  
 **Dificultad:** ⭐⭐⭐ Avanzado  
