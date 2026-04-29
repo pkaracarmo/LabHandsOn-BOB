@@ -1,4 +1,4 @@
-# 🛡️ LAB 3: Bob el Guardián - Seguridad
+# 🛡️ LAB 3: IBM Bob el Guardián - Seguridad
 
 > **📖 IMPORTANTE:** Para una mejor experiencia de lectura, activa el **Markdown Preview**:
 > - Presiona `Cmd + Shift + V` (Mac) o `Ctrl + Shift + V` (Windows/Linux)
@@ -8,47 +8,47 @@
 
 **Duración:** 10 minutos  
 **Dificultad:** ⭐⭐ Intermedio  
-**Modo de Bob:** Ask Mode (❓)
+**Modo de IBM Bob:** Ask Mode (❓)
 
 ## 🎯 Objetivos de Aprendizaje
 
 Al finalizar este laboratorio, serás capaz de:
-- ✅ Usar Bob para detectar vulnerabilidades de seguridad automáticamente
-- ✅ Entender los iconos de seguridad que Bob muestra en el código
+- ✅ Usar IBM Bob para detectar vulnerabilidades de seguridad automáticamente
+- ✅ Entender los iconos de seguridad que IBM Bob muestra en el código
 - ✅ Obtener sugerencias de remediación con código corregido
 - ✅ Generar reportes de seguridad profesionales
 
-## 🤔 ¿Qué es Bob el Guardián?
+## 🤔 ¿Qué es IBM Bob el Guardián?
 
-Bob tiene capacidades integradas de **análisis de seguridad** que detectan vulnerabilidades automáticamente mientras escribes código. Es como tener un experto en seguridad revisando tu código en tiempo real.
+IBM Bob tiene capacidades integradas de **análisis de seguridad** que detectan vulnerabilidades automáticamente mientras escribes código. Es como tener un experto en seguridad revisando tu código en tiempo real.
 
-### 💡 ¿Qué Detecta Bob?
+### 💡 ¿Qué Detecta IBM Bob?
 
 - 🔴 **Vulnerabilidades críticas:** Hardcoded secrets, SQL injection, code injection
 - 🟡 **Problemas de seguridad:** Falta de validación, exposición de datos sensibles
 - 🟠 **Malas prácticas:** Passwords sin hash, tokens sin expiración
 - 🔵 **Mejoras recomendadas:** Soft deletes, rate limiting, logging seguro
 
-### 🎯 Cómo Funciona la Detección de Bob
+### 🎯 Cómo Funciona la Detección de IBM Bob
 
-**Bob analiza tu código en tiempo real** y detecta vulnerabilidades automáticamente basándose en:
+**IBM Bob analiza tu código en tiempo real** y detecta vulnerabilidades automáticamente basándose en:
 - Patrones de código inseguro
 - Hardcoded secrets y credenciales
 - Falta de validación y sanitización
 - Exposición de datos sensibles
 - Malas prácticas de seguridad
 
-**💡 Importante:** Los comentarios `🛡️ VULNERABILIDAD #X` en el código son **educativos** para ayudarte a identificar cada problema. Bob detecta las vulnerabilidades por el **código real**, no por los comentarios.
+**💡 Importante:** Los comentarios `🛡️ VULNERABILIDAD #X` en el código son **educativos** para ayudarte a identificar cada problema. IBM Bob detecta las vulnerabilidades por el **código real**, no por los comentarios.
 
-## 🔍 Los Iconos de Bob
+## 🔍 Los Iconos de IBM Bob
 
-Bob muestra **2 tipos de iconos** a la izquierda del código:
+IBM Bob muestra **2 tipos de iconos** a la izquierda del código:
 
 ![Iconos de Bob](../assets/iconos_bob.png)
 
 | Icono | Significado | Cuándo Aparece |
 |-------|-------------|----------------|
-| 🪖 **Casco de Bob** | Sugerencia o acción de Bob | Code review, bugs, mejoras de código |
+| 🪖 **Casco de IBM Bob** | Sugerencia o acción de IBM Bob | Code review, bugs, mejoras de código |
 | 🛡️ **Escudo** | Vulnerabilidad de seguridad | Security scan, problemas de seguridad |
 
 **En este laboratorio verás ambos tipos de iconos:**
@@ -62,7 +62,7 @@ Vamos a analizar código vulnerable intencionalmente para aprender a detectar pr
 ### Paso 1: Activar Ask Mode
 
 **Cambia a Ask Mode:**
-- Haz clic en el selector de modos de Bob (parte superior derecha)
+- Haz clic en el selector de modos de IBM Bob (parte superior derecha)
 - Selecciona **❓ Ask Mode**
 - Verifica en la barra de estado: `❓ Ask`
 
@@ -71,10 +71,10 @@ Vamos a analizar código vulnerable intencionalmente para aprender a detectar pr
 Abre el archivo `codigo-vulnerable/authController-vulnerable.js` y observa:
 - Los comentarios `🛡️ VULNERABILIDAD #X` que marcan las 15 vulnerabilidades de seguridad
 - Los comentarios `🪖` que marcan problemas de calidad de código
-- Los iconos de Bob (🛡️ escudo y 🪖 casco) que aparecen en el código
-- El código vulnerable y con problemas de calidad que Bob detecta
+- Los iconos de IBM Bob (🛡️ escudo y 🪖 casco) que aparecen en el código
+- El código vulnerable y con problemas de calidad que IBM Bob detecta
 
-**Pídele a Bob en Ask Mode:**
+**Pídele a IBM Bob en Ask Mode:**
 
 ```
 Analiza el archivo lab-3-seguridad/codigo-vulnerable/authController-vulnerable.js
@@ -91,21 +91,21 @@ Organiza por severidad.
 
 ## 🎉 Lo Que Acabas de Lograr
 
-En 10 minutos, usaste Bob para:
+En 10 minutos, usaste IBM Bob para:
 1. ✅ Detectar vulnerabilidades y problemas de código automáticamente
-2. ✅ Entender los iconos de seguridad y calidad de Bob
+2. ✅ Entender los iconos de seguridad y calidad de IBM Bob
 3. ✅ Explorar vulnerabilidades con sus detalles y severidad
 4. ✅ Generar un reporte de seguridad profesional
 
-**Tiempo sin Bob:** 2-3 horas de auditoría manual
-**Tiempo con Bob:** 10 minutos de análisis automatizado
+**Tiempo sin IBM Bob:** 2-3 horas de auditoría manual
+**Tiempo con IBM Bob:** 10 minutos de análisis automatizado
 **Ahorro:** ~90% de tiempo + mayor precisión
 
 ## 💡 Mejores Prácticas de Seguridad
 
 ### ✅ DO (Hacer)
 
-1. **Analiza con Bob antes de cada commit** - Detecta problemas temprano
+1. **Analiza con IBM Bob antes de cada commit** - Detecta problemas temprano
 2. **Valida TODOS los inputs del usuario** - Previene inyecciones
 3. **Usa variables de entorno para secrets** - Nunca en código fuente
 4. **Implementa rate limiting** - Previene fuerza bruta
@@ -113,7 +113,7 @@ En 10 minutos, usaste Bob para:
 6. **Usa JWT con expiración** - Tokens con tiempo limitado
 7. **Implementa autorización** - Verifica permisos siempre
 8. **Soft delete en producción** - Permite recuperación
-9. **Revisa los iconos de Bob regularmente** - Mantén código seguro
+9. **Revisa los iconos de IBM Bob regularmente** - Mantén código seguro
 10. **Mantén dependencias actualizadas** - Parches de seguridad
 
 ### ❌ DON'T (No Hacer)
@@ -121,7 +121,7 @@ En 10 minutos, usaste Bob para:
 1. **No hardcodees secrets** - Usa .env y .gitignore
 2. **No expongas errores internos** - Mensajes genéricos al cliente
 3. **No confíes en datos del cliente** - Valida y sanitiza siempre
-4. **No ignores los iconos de Bob** - Son alertas importantes
+4. **No ignores los iconos de IBM Bob** - Son alertas importantes
 5. **No uses algoritmos débiles** - bcrypt, no comparación directa
 6. **No almacenes passwords en texto plano** - Siempre hasheados
 7. **No reveles si usuarios existen** - Mensajes genéricos
@@ -133,24 +133,26 @@ En 10 minutos, usaste Bob para:
 
 ## 🔄 Próximos Pasos
 
-¡Excelente trabajo! Ahora sabes cómo usar Bob para detectar y corregir vulnerabilidades.
+¡Excelente trabajo! Ahora sabes cómo usar IBM Bob para detectar y corregir vulnerabilidades.
 
-**Continúa con:** [LAB 4: Crea tu Propio Bob - Modo Personalizado](../lab-4-modo-personalizado/README.md)
+**Continúa con:** [LAB 4: Crea tu Propio IBM Bob - Modo Personalizado](../lab-4-modo-personalizado/README.md)
 
-En el siguiente laboratorio, aprenderás a crear tu propio modo especializado de Bob.
+En el siguiente laboratorio, aprenderás a crear tu propio modo especializado de IBM Bob.
 
 ## 📚 Recursos Adicionales
 
+- [Documentación Oficial de IBM Bob](https://bob.ibm.com/docs/ide)
 - [OWASP Top 10](https://owasp.org/www-project-top-ten/)
 - [CWE Top 25](https://cwe.mitre.org/top25/)
-- [Bob Security Best Practices](https://bob.ibm.com/docs/security)
 - [CVE Database](https://cve.mitre.org/)
 
 ## 💬 ¿Preguntas?
 
-- Pregúntale a Bob: "Explícame más sobre seguridad"
-- [FAQ de Seguridad](https://bob.ibm.com/docs/faq/security)
-- [Discord - Canal #security](https://discord.gg/bob-ai)
+¿Necesitas ayuda con este laboratorio? Contacta a nuestros expertos:
+
+- **Rodrigo Seguel:** [rseguel@cl.ibm.com](mailto:rseguel@cl.ibm.com)
+- **Pedro Kara:** [pkara@ibm.com](mailto:pkara@ibm.com)
+- **Luis Reyes:** [luisreyes@ibm.com](mailto:luisreyes@ibm.com)
 
 ---
 

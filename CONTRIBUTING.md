@@ -1,6 +1,6 @@
 # 🤝 Guía de Contribución
 
-¡Gracias por tu interés en contribuir al Hands-On Lab de Bob! Este documento te guiará en el proceso.
+¡Gracias por tu interés en contribuir al Hands-On Lab de IBM Bob! Este documento te guiará en el proceso.
 
 ## 📋 Tabla de Contenidos
 
@@ -52,7 +52,7 @@ Si encuentras un problema:
    - Pasos para reproducir
    - Comportamiento esperado vs actual
    - Screenshots si aplica
-   - Información del entorno (OS, versión de Bob, etc.)
+   - Información del entorno (OS, versión de IBM Bob, etc.)
 
 ### Plantilla de Issue
 
@@ -76,7 +76,7 @@ Si encuentras un problema:
 
 ## Entorno
 - OS: [e.g. macOS 13.0]
-- Bob Version: [e.g. 1.2.3]
+- IBM Bob Version: [e.g. 1.2.3]
 - Lab: [e.g. LAB 3]
 ```
 
@@ -241,20 +241,21 @@ Antes de enviar un PR:
 
 ## 📚 Recursos Adicionales
 
-- [Documentación de Bob](https://bob.ibm.com/docs)
+- [Documentación Oficial de IBM Bob](https://bob.ibm.com/docs/ide)
 - [Markdown Guide](https://www.markdownguide.org/)
 - [Conventional Commits](https://www.conventionalcommits.org/)
 
 ## 💬 ¿Preguntas?
 
-Si tienes preguntas:
-- Abre un issue con el tag `question`
-- Únete a nuestro [Discord](https://discord.gg/bob-ai)
-- Contacta al equipo: bob-labs@ibm.com
+¿Tienes preguntas? Contacta a nuestros expertos:
+
+- **Rodrigo Seguel:** [rseguel@cl.ibm.com](mailto:rseguel@cl.ibm.com)
+- **Pedro Kara:** [pkara@ibm.com](mailto:pkara@ibm.com)
+- **Luis Reyes:** [luisreyes@ibm.com](mailto:luisreyes@ibm.com)
 
 ## 🙏 Agradecimientos
 
-Gracias a todos los contribuidores que hacen este proyecto mejor:
+Gracias a todos los contribuidores que hacen este proyecto mejor
 
 <!-- ALL-CONTRIBUTORS-LIST:START -->
 <!-- Aquí se agregarán automáticamente los contribuidores -->

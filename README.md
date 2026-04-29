@@ -1,4 +1,4 @@
-# 🤖 Bob Hands-On Lab - Descubre el Futuro del Desarrollo con IA
+# 🤖 IBM Bob Hands-On Lab - Descubre el Futuro del Desarrollo con IA
 
 > **📖 IMPORTANTE:** Para una mejor experiencia de lectura, activa el **Markdown Preview**:
 > - Presiona `Cmd + Shift + V` (Mac) o `Ctrl + Shift + V` (Windows/Linux)
@@ -7,47 +7,42 @@
 
 ![Bob Banner](./assets/banner_bob.png)
 
-Bienvenido al laboratorio práctico de **IBM Bob**, el asistente de IA que revoluciona la forma en que desarrollamos software. En este hands-on de 60 minutos, descubrirás por qué Bob se destaca de la competencia y cómo puede transformar tu flujo de trabajo.
+Bienvenido al laboratorio práctico de **IBM Bob**, el asistente de IA que revoluciona la forma en que desarrollamos software. En este hands-on de 60 minutos, descubrirás por qué IBM Bob se destaca de la competencia y cómo puede transformar tu flujo de trabajo.
 
 ## 🎯 ¿Qué Aprenderás?
 
-- ✅ Usar los **modos especializados** de Bob para diferentes tareas
+- ✅ Usar los **modos especializados** de IBM Bob para diferentes tareas
 - ✅ Analizar código y generar documentación automáticamente
 - ✅ Detectar vulnerabilidades de seguridad en tu código
-- ✅ **Crear tu propio modo personalizado** de Bob
+- ✅ **Crear tu propio modo personalizado** de IBM Bob
 - ✅ Integrar herramientas externas con **MCP (Model Context Protocol)**
-- ✅ Comparar Bob con otras herramientas de IA (Cursor, GitHub Copilot, Claude Code)
+- ✅ Comparar IBM Bob con otras herramientas de IA (Cursor, GitHub Copilot, Claude Code)
 
 ## ⚡ Quick Start (10 minutos)
 
 ### Requisitos Previos
-- IDE de Bob instalada
+- IDE de IBM Bob instalada
 - Node.js 18+ (para algunos ejemplos)
 - Python 3.8+ (para ejemplos de seguridad)
 
-### Configuración de Bob
+### Configuración de IBM Bob
 
-1. **Abrir la IDE de Bob:**
-   - Inicia la aplicación de Bob en tu sistema
-   - La IDE de Bob viene con todas las funcionalidades integradas
+1. **Abrir la IDE de IBM Bob:**
+   - Inicia la aplicación de IBM Bob en tu sistema
+   - La IDE de IBM Bob viene con todas las funcionalidades integradas
 
-2. **Configurar tu API Key (si es necesario):**
-   - Abre la configuración (Cmd/Ctrl + ,)
-   - Busca "API Key"
-   - Ingresa tu API key de IBM si se solicita
-
-3. **Verificar instalación:**
+2. **Verificar instalación:**
    - Abre un proyecto o carpeta
-   - Presiona `Cmd/Ctrl + Shift + I` para abrir el chat de Bob
-   - Deberías ver la interfaz de Bob lista para usar
+   - Presiona `Cmd/Ctrl + Shift + I` para abrir el chat de IBM Bob
+   - Deberías ver la interfaz de IBM Bob lista para usar
 
 ![Instalación de Bob](./assets/bob-installation.png)
 
 ## 🧪 Laboratorios
 
-### 📚 [LAB 1: Conociendo a Bob - Ask Mode](./lab-1-ask-mode/README.md)
+### 📚 [LAB 1: Conociendo a IBM Bob - Ask Mode](./lab-1-ask-mode/README.md)
 **Duración:** 8 minutos  
-**Objetivo:** Aprende a usar Bob para analizar código y generar documentación
+**Objetivo:** Aprende a usar IBM Bob para analizar código y generar documentación
 
 **Lo que harás:**
 - Analizar la arquitectura de un proyecto existente
@@ -56,14 +51,14 @@ Bienvenido al laboratorio práctico de **IBM Bob**, el asistente de IA que revol
 
 ### 🎭 [LAB 2: El Poder de los Modos](./lab-2-modos-existentes/README.md)
 **Duración:** 12 minutos  
-**Objetivo:** Experimenta con los diferentes modos especializados de Bob
+**Objetivo:** Experimenta con los diferentes modos especializados de IBM Bob
 
 **Lo que harás:**
 - **Code Mode:** Implementar una nueva funcionalidad
 - **Plan Mode:** Diseñar una solución arquitectónica
 - **Orchestrator:** Revisar cambios y detectar problemas
 
-### 🛡️ [LAB 3: Bob el Guardián - Seguridad](./lab-3-seguridad/README.md)
+### 🛡️ [LAB 3: IBM Bob el Guardián - Seguridad](./lab-3-seguridad/README.md)
 **Duración:** 10 minutos  
 **Objetivo:** Detecta y corrige vulnerabilidades de seguridad
 
@@ -72,7 +67,7 @@ Bienvenido al laboratorio práctico de **IBM Bob**, el asistente de IA que revol
 - Obtener sugerencias de remediación
 - Generar un reporte de seguridad
 
-### 🚀 [LAB 4: Crea tu Propio Bob - Modo Personalizado](./lab-4-modo-personalizado/README.md)
+### 🚀 [LAB 4: Crea tu Propio IBM Modo Personalizado](./lab-4-modo-personalizado/README.md)
 **Duración:** 12 minutos  
 **Objetivo:** Diseña y crea un modo especializado para comparación de precios
 
@@ -82,19 +77,19 @@ Bienvenido al laboratorio práctico de **IBM Bob**, el asistente de IA que revol
 - Probar tu modo en acción
 - Publicar en el marketplace (opcional)
 
-### 🔌 [LAB 5: Conecta Bob al Mundo - MCP con Tavily](./lab-5-mcp-tavily/README.md)
+### 🔌 [LAB 5: Conecta IBM Bob al Mundo - MCP con Tavily](./lab-5-mcp-tavily/README.md)
 **Duración:** 12 minutos  
-**Objetivo:** Integra Bob con herramientas externas usando MCP
+**Objetivo:** Integra IBM Bob con herramientas externas usando MCP
 
 **Lo que harás:**
 - Configurar Tavily Search API
-- Conectar Bob con Tavily usando MCP
-- Realizar búsquedas web en tiempo real desde Bob
+- Conectar IBM Bob con Tavily usando MCP
+- Realizar búsquedas web en tiempo real desde IBM Bob
 - Combinar MCP con modos personalizados
 
-## 🏆 ¿Por Qué Bob es Diferente?
+## 🏆 ¿Por Qué IBM Bob es Diferente?
 
-| Característica | Bob | Cursor | GitHub Copilot | Claude Code |
+| Característica | IBM Bob | Cursor | GitHub Copilot | Claude Code |
 |----------------|-----|--------|----------------|-------------|
 | **Modos Especializados** | ✅ Múltiples modos | ❌ | ❌ | ❌ |
 | **Confirmación Paso a Paso** | ✅ Seguro | ⚠️ Limitado | ❌ | ⚠️ Limitado |
@@ -106,13 +101,13 @@ Bienvenido al laboratorio práctico de **IBM Bob**, el asistente de IA que revol
 ## 💡 Casos de Uso Reales
 
 ### 🏢 Empresa de E-commerce
-"Bob nos ayudó a reducir el tiempo de code review en un 40% usando el modo Code Reviewer y detectó 15 vulnerabilidades críticas antes de producción."
+"IBM Bob nos ayudó a reducir el tiempo de code review en un 40% usando el modo Code Reviewer y detectó 15 vulnerabilidades críticas antes de producción."
 
 ### 🏦 Fintech Startup
-"Creamos un modo personalizado para cumplimiento PCI-DSS. Bob ahora revisa automáticamente cada PR contra nuestros estándares de seguridad."
+"Creamos un modo personalizado para cumplimiento PCI-DSS. IBM Bob ahora revisa automáticamente cada PR contra nuestros estándares de seguridad."
 
 ### 🎮 Estudio de Videojuegos
-"Con MCP conectamos Bob a nuestra base de datos de assets. Ahora puede buscar y sugerir recursos existentes mientras programamos."
+"Con MCP conectamos IBM Bob a nuestra base de datos de assets. Ahora puede buscar y sugerir recursos existentes mientras programamos."
 
 ## 📊 Cronograma del Hands-On
 
@@ -128,44 +123,29 @@ Bienvenido al laboratorio práctico de **IBM Bob**, el asistente de IA que revol
 
 ## 🎓 Próximos Pasos
 
-Después de completar este hands-on:
+Después de completar este hands-on, puedes profundizar en el uso de IBM Bob visitando nuestra documentación oficial.
 
-1. **Explora el Marketplace de Modos:**
-   - Visita [Bob Marketplace](https://bob-marketplace.ibm.com)
-   - Descarga modos creados por la comunidad
-   - Comparte tus propios modos
+- **Documentación Completa:** [https://bob.ibm.com/docs/ide](https://bob.ibm.com/docs/ide)
 
-2. **Únete a la Comunidad:**
-   - [Discord de Bob](https://discord.gg/bob-ai)
-   - [GitHub Discussions](https://github.com/ibm/bob/discussions)
-   - [Stack Overflow - Tag: ibm-bob](https://stackoverflow.com/questions/tagged/ibm-bob)
+## 🆘 Soporte y Contacto
 
-3. **Recursos Adicionales:**
-   - [Documentación Oficial](https://bob.ibm.com/docs)
-   - [Video Tutoriales](https://bob.ibm.com/tutorials)
-   - [Blog de Bob](https://bob.ibm.com/blog)
+¿Necesitas ayuda o tienes preguntas? Contacta a nuestros expertos:
 
-4. **Certificación:**
-   - Obtén tu certificación "Bob Expert"
-   - [Programa de Certificación](https://bob.ibm.com/certification)
+- **Rodrigo Seguel:** [rseguel@cl.ibm.com](mailto:rseguel@cl.ibm.com)
+- **Pedro Kara:** [pkara@ibm.com](mailto:pkara@ibm.com)
+- **Luis Reyes:** [luisreyes@ibm.com](mailto:luisreyes@ibm.com)
 
-## 🆘 Soporte
+## 📝 Feedback de la Sesión
 
-¿Necesitas ayuda?
-- 📧 Email: bob-support@ibm.com
-- 💬 Chat en vivo: [bob.ibm.com/support](https://bob.ibm.com/support)
-- 📚 FAQ: [bob.ibm.com/faq](https://bob.ibm.com/faq)
+Tu opinión es muy importante para nosotros. Una vez finalizados todos los laboratorios, por favor completa nuestra encuesta de satisfacción para recibir tu feedback de la sesión:
 
-## 📝 Feedback
-
-Tu opinión es importante. Por favor completa nuestra encuesta de 2 minutos:
-[Encuesta de Feedback](https://forms.ibm.com/bob-handson-feedback)
+[👉 Completar Encuesta de Feedback](https://docs.google.com/forms/d/e/1FAIpQLScQQusRnlVY73AUwLbM1kTzTE7PjPuTXMK8G4r5WqewaTETYg/viewform?usp=publish-editor)
 
 ---
 
 **¡Comencemos! 🚀**
 
-Dirígete al [LAB 1: Ask Mode](./lab-1-ask-mode/README.md) para comenzar tu viaje con Bob.
+Dirígete al [LAB 1: Ask Mode](./lab-1-ask-mode/README.md) para comenzar tu viaje con IBM Bob.
 
 ---
 

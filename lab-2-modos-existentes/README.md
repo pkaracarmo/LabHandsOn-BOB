@@ -9,21 +9,21 @@
 
 **Duración:** 12 minutos  
 **Dificultad:** ⭐⭐ Intermedio  
-**Modos de Bob:** Ask (❓), Plan (📋), Code (💻), Advanced (🛠️), Orchestrator (🔀)
+**Modos de IBM Bob:** Ask (❓), Plan (📋), Code (💻), Advanced (🛠️), Orchestrator (🔀)
 
 ## 🎯 Objetivos de Aprendizaje
 
 Al finalizar este laboratorio, serás capaz de:
-- ✅ Entender qué son los modos de Bob
+- ✅ Entender qué son los modos de IBM Bob
 - ✅ Cambiar entre diferentes modos según la tarea
 - ✅ Usar Code Mode para implementar funcionalidades
 - ✅ Usar Plan Mode para diseñar soluciones
 - ✅ Usar Ask Mode para entender código existente
-- ✅ Comparar Bob con otras herramientas de IA
+- ✅ Comparar IBM Bob con otras herramientas de IA
 
-## 🎭 Los Modos de Bob - Tu Equipo de Expertos
+## 🎭 Los Modos de IBM Bob - Tu Equipo de Expertos
 
-Imagina que Bob es como tener 5 expertos diferentes en tu equipo, cada uno especializado en una tarea específica:
+Imagina que IBM Bob es como tener 5 expertos diferentes en tu equipo, cada uno especializado en una tarea específica:
 
 ```mermaid
 graph LR
@@ -144,7 +144,7 @@ Orchestrator divide en:
 
 ### Escenario: Agregar Sistema de Carrito de Compras
 
-Vamos a implementar un sistema de carrito de compras en nuestra API de e-commerce, pero usando **diferentes modos de Bob** para cada fase del desarrollo.
+Vamos a implementar un sistema de carrito de compras en nuestra API de e-commerce, pero usando **diferentes modos de IBM Bob** para cada fase del desarrollo.
 
 ### Paso 1: Plan Mode - Diseñar la Solución
 
@@ -152,11 +152,11 @@ Primero, vamos a usar **Plan Mode** para diseñar la arquitectura de nuestro car
 
 **1. Cambia a Plan Mode:**
 
-Haz clic en el selector de modos de Bob ubicado en la parte superior derecha de la ventana y selecciona **📋 Plan Mode**.
+Haz clic en el selector de modos de IBM Bob ubicado en la parte superior derecha de la ventana y selecciona **📋 Plan Mode**.
 
 ![Activar Plan Mode](../assets/lab2_bob.png)
 
-**2. Abre el chat de Bob y pregunta:**
+**2. Abre el chat de IBM Bob y pregunta:**
 
 ```
 Necesito diseñar un sistema de carrito de compras para nuestra API de e-commerce.
@@ -197,9 +197,9 @@ Ahora que tenemos el plan, vamos a implementarlo usando **Code Mode**.
 
 **1. Cambia a Code Mode:**
 
-Haz clic en el selector de modos de Bob ubicado en la parte superior derecha de la ventana y selecciona **💻 Code Mode**.
+Haz clic en el selector de modos de IBM Bob ubicado en la parte superior derecha de la ventana y selecciona **💻 Code Mode**.
 
-**2. Pídele a Bob que implemente el modelo:**
+**2. Pídele a IBM Bob que implemente el modelo:**
 
 ```
 Basándote en el plan anterior, crea el modelo Cart en 
@@ -256,7 +256,7 @@ Ahora que tenemos el código implementado, vamos a usar **Ask Mode** para entend
 
 **1. Cambia a Ask Mode:**
 
-Haz clic en el selector de modos de Bob ubicado en la parte superior derecha de la ventana y selecciona **❓ Ask Mode**.
+Haz clic en el selector de modos de IBM Bob ubicado en la parte superior derecha de la ventana y selecciona **❓ Ask Mode**.
 
 **2. Haz preguntas sobre el código:**
 
@@ -336,7 +336,7 @@ Acabas de usar 3 modos diferentes para una sola tarea:
 Tú piensas → Escribes código → Revisas manualmente → Corriges
 ```
 
-**Flujo con Bob (con modos):**
+**Flujo con IBM Bob (con modos):**
 ```
 Plan Mode diseña → Code Mode implementa → Ask Mode analiza → Code Mode mejora → Listo
 ```
@@ -365,7 +365,7 @@ Verifica que completaste todos los pasos:
 
 ### 📋 Archivos Base Incluidos
 
-El directorio `ejercicio-carrito/` contiene archivos base con TODOs para que los completes con ayuda de Bob:
+El directorio `ejercicio-carrito/` contiene archivos base con TODOs para que los completes con ayuda de IBM Bob:
 
 ```
 ejercicio-carrito/
@@ -635,24 +635,23 @@ Subtarea 10 → Code Mode:
 
 ## 🔄 Próximos Pasos
 
-¡Excelente trabajo! Ahora dominas los modos principales de Bob y entiendes por qué son únicos.
+¡Excelente trabajo! Ahora dominas los modos principales de IBM Bob y entiendes por qué son únicos.
 
-**Continúa con:** [LAB 3: Bob el Guardián - Seguridad](../lab-3-seguridad/README.md)
+**Continúa con:** [LAB 3: IBM Bob el Guardián - Seguridad](../lab-3-seguridad/README.md)
 
-En el siguiente laboratorio, aprenderás a usar Bob para detectar y corregir vulnerabilidades de seguridad.
+En el siguiente laboratorio, aprenderás a usar IBM Bob para detectar y corregir vulnerabilidades de seguridad.
 
 ## 📚 Recursos Adicionales
 
-- [Documentación de Modos](https://bob.ibm.com/docs/modes)
-- [Guía de Mejores Prácticas](https://bob.ibm.com/docs/best-practices)
-- [Video: Workflow con Modos](https://bob.ibm.com/videos/modes-workflow)
-- [Cheat Sheet de Modos](https://bob.ibm.com/docs/modes-cheatsheet.pdf)
+- [Documentación Oficial de IBM Bob](https://bob.ibm.com/docs/ide)
 
 ## 💬 ¿Preguntas?
 
-- Pregúntale a Bob: "Explícame más sobre los modos"
-- [FAQ de Modos](https://bob.ibm.com/docs/faq/modes)
-- [Discord - Canal #modes](https://discord.gg/bob-ai)
+¿Necesitas ayuda con este laboratorio? Contacta a nuestros expertos:
+
+- **Rodrigo Seguel:** [rseguel@cl.ibm.com](mailto:rseguel@cl.ibm.com)
+- **Pedro Kara:** [pkara@ibm.com](mailto:pkara@ibm.com)
+- **Luis Reyes:** [luisreyes@ibm.com](mailto:luisreyes@ibm.com)
 
 ---
 

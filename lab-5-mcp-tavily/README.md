@@ -1,4 +1,4 @@
-# 🔌 LAB 5: Conectando Bob al Mundo - MCP con Tavily
+# 🔌 LAB 5: Conectando IBM Bob al Mundo - MCP con Tavily
 
 > **📖 IMPORTANTE:** Para una mejor experiencia de lectura, activa el **Markdown Preview**:
 > - Presiona `Cmd + Shift + V` (Mac) o `Ctrl + Shift + V` (Windows/Linux)
@@ -9,41 +9,41 @@
 
 **Duración:** 10 minutos  
 **Dificultad:** ⭐⭐⭐ Avanzado  
-**Modo de Bob:** Advanced Mode (🛠️)
+**Modo de IBM Bob:** Advanced Mode (🛠️)
 
 ## 🎯 Objetivos de Aprendizaje
 
 Al finalizar este laboratorio, serás capaz de:
 - ✅ Entender qué es MCP en palabras simples
 - ✅ Configurar Tavily Search API
-- ✅ Conectar Bob con herramientas externas
-- ✅ Realizar búsquedas web en tiempo real desde Bob
+- ✅ Conectar IBM Bob con herramientas externas
+- ✅ Realizar búsquedas web en tiempo real desde IBM Bob
 
 ## 🤔 ¿Qué es MCP?
 
 ### Analogía Simple
 
-Imagina que Bob es un experto que solo habla español, y Tavily (búsqueda web) solo habla inglés.
+Imagina que IBM Bob es un experto que solo habla español, y Tavily (búsqueda web) solo habla inglés.
 
 **Sin MCP:**
 ```
-Bob: "No puedo buscar en la web, no hablo ese idioma"
+IBM Bob: "No puedo buscar en la web, no hablo ese idioma"
 ```
 
 **Con MCP:**
 ```
-MCP: "Yo traduzco entre Bob y Tavily"
-Bob: "Ahora puedo buscar en la web a través de MCP"
+MCP: "Yo traduzco entre IBM Bob y Tavily"
+IBM Bob: "Ahora puedo buscar en la web a través de MCP"
 ```
 
 ### En Palabras Simples
 
-**MCP (Model Context Protocol)** permite a Bob conectarse con herramientas externas.
+**MCP (Model Context Protocol)** permite a IBM Bob conectarse con herramientas externas.
 
-Piénsalo como: **Un adaptador universal que conecta Bob con el mundo exterior.**
+Piénsalo como: **Un adaptador universal que conecta IBM Bob con el mundo exterior.**
 
 En este lab:
-- **Bob** = Tu asistente de IA
+- **IBM Bob** = Tu asistente de IA
 - **MCP** = El conector/traductor
 - **Tavily** = La herramienta externa de búsqueda
 
@@ -80,9 +80,9 @@ https://www.tavily.com
 
 ### Paso 2: Configurar MCP en IBM Bob
 
-Ahora vamos a configurar Bob para usar Tavily a través de MCP.
+Ahora vamos a configurar IBM Bob para usar Tavily a través de MCP.
 
-**1. Abre IBM Bob en VS Code**
+**1. Abre IBM Bob**
 
 **2. Abre el menú de tres puntos (⋮) en la parte superior derecha**
 
@@ -124,19 +124,19 @@ Con eso ya debería salir activo el MCP de Tavily.
 
 ![Tavily Activado](../assets/Tavily_Activado.png)
 
-> **✅ Verificación:** Después de recargar, deberías ver Tavily disponible en las herramientas MCP de Bob.
+> **✅ Verificación:** Después de recargar, deberías ver Tavily disponible en las herramientas MCP de IBM Bob.
 
 ### Paso 3: Probar la Conexión
 
-Vamos a verificar que Bob puede buscar en la web usando Tavily.
+Vamos a verificar que IBM Bob puede buscar en la web usando Tavily.
 
 **1. Cambia a Advanced Mode:**
 
-Haz clic en el selector de modos de Bob (parte superior derecha) y selecciona **🛠️ Advanced**.
+Haz clic en el selector de modos de IBM Bob (parte superior derecha) y selecciona **🛠️ Advanced**.
 
 > **Nota:** Solo Advanced Mode puede usar herramientas MCP.
 
-**2. Abre el chat de Bob y prueba:**
+**2. Abre el chat de IBM Bob y prueba:**
 
 ```
 Busca en la web la información más reciente sobre 
@@ -149,7 +149,7 @@ Necesito:
 4. Fecha de la información
 ```
 
-**🎯 Observa cómo Bob:**
+**🎯 Observa cómo IBM Bob:**
 - Usa Tavily para buscar en tiempo real
 - Obtiene información actualizada
 - Cita las fuentes
@@ -172,7 +172,7 @@ en Node.js 20.x?
 
 ## 💡 Qué Puedes Hacer con MCP
 
-MCP no es solo para búsqueda web. Puedes conectar Bob a:
+MCP no es solo para búsqueda web. Puedes conectar IBM Bob a:
 
 - 🔍 **Búsqueda Web** (Tavily, Google)
 - 💬 **Comunicación** (Slack, Teams)
@@ -184,7 +184,7 @@ MCP no es solo para búsqueda web. Puedes conectar Bob a:
 
 ## 🎯 Puntos Clave para Recordar
 
-1. **MCP conecta Bob con herramientas externas** - Como un adaptador universal
+1. **MCP conecta IBM Bob con herramientas externas** - Como un adaptador universal
 2. **Tavily proporciona búsqueda web en tiempo real** - Información actualizada, no solo datos de entrenamiento
 3. **Solo Advanced Mode puede usar MCP** - Cambia de modo cuando lo necesites
 4. **Protege tus API keys** - Nunca las subas a Git
@@ -196,29 +196,28 @@ MCP no es solo para búsqueda web. Puedes conectar Bob a:
 En solo 10 minutos:
 1. ✅ Aprendiste qué es MCP y por qué es importante
 2. ✅ Configuraste Tavily Search API
-3. ✅ Conectaste Bob con una herramienta externa
-4. ✅ Realizaste búsquedas web en tiempo real desde Bob
+3. ✅ Conectaste IBM Bob con una herramienta externa
+4. ✅ Realizaste búsquedas web en tiempo real desde IBM Bob
 
-**Tiempo sin Bob:** Requeriría investigación manual e integración
-**Tiempo con Bob + MCP:** 10 minutos
-**Beneficio:** Bob ahora tiene acceso a información en tiempo real
+**Tiempo sin IBM Bob:** Requeriría investigación manual e integración
+**Tiempo con IBM Bob + MCP:** 10 minutos
+**Beneficio:** IBM Bob ahora tiene acceso a información en tiempo real
 
 ---
 
 ## 🔄 Próximos Pasos
 
-¡Felicitaciones! Has completado todos los laboratorios del Hands-On de Bob.
+¡Felicitaciones! Has completado todos los laboratorios del Hands-On de IBM Bob.
 
 **Ahora puedes:**
-- ✅ Usar todos los modos de Bob efectivamente
+- ✅ Usar todos los modos de IBM Bob efectivamente
 - ✅ Crear tus propios modos personalizados
 - ✅ Integrar herramientas externas con MCP
 - ✅ Detectar y corregir vulnerabilidades
 - ✅ Analizar y documentar código
 
 **Continúa aprendiendo:**
-- [Documentación Completa de Bob](https://bob.ibm.com/docs)
-- [Marketplace de Modos](https://bob.ibm.com/marketplace)
+- [Documentación Oficial de IBM Bob](https://bob.ibm.com/docs/ide)
 - [Especificación del Protocolo MCP](https://modelcontextprotocol.io)
 
 ## 📚 Recursos Adicionales
@@ -231,14 +230,13 @@ En solo 10 minutos:
 - [Documentación de Tavily](https://docs.tavily.com)
 - [Referencia de API de Tavily](https://docs.tavily.com/api-reference)
 
-### Bob
-- [Guía de MCP en Bob](https://bob.ibm.com/docs/mcp)
-- [Mejores Prácticas de MCP](https://bob.ibm.com/docs/mcp/best-practices)
-
 ## 💬 ¿Preguntas?
 
-- Pregúntale a Bob: "Explícame más sobre MCP"
-- [FAQ de MCP](https://bob.ibm.com/docs/faq/mcp)
+¿Necesitas ayuda con este laboratorio? Contacta a nuestros expertos:
+
+- **Rodrigo Seguel:** [rseguel@cl.ibm.com](mailto:rseguel@cl.ibm.com)
+- **Pedro Kara:** [pkara@ibm.com](mailto:pkara@ibm.com)
+- **Luis Reyes:** [luisreyes@ibm.com](mailto:luisreyes@ibm.com)
 
 ---
 

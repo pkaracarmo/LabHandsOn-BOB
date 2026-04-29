@@ -1,4 +1,4 @@
-# 🔍 LAB 1: Conociendo a Bob - Ask Mode
+# 🔍 LAB 1: Conociendo a IBM Bob - Ask Mode
 
 > **📖 IMPORTANTE:** Para una mejor experiencia de lectura, activa el **Markdown Preview**:
 > - Presiona `Cmd + Shift + V` (Mac) o `Ctrl + Shift + V` (Windows/Linux)
@@ -9,20 +9,20 @@
 
 **Duración:** 8 minutos  
 **Dificultad:** ⭐ Principiante  
-**Modo de Bob:** Ask Mode (❓)
+**Modo de IBM Bob:** Ask Mode (❓)
 
 ## 🎯 Objetivos de Aprendizaje
 
 Al finalizar este laboratorio, serás capaz de:
-- ✅ Activar y usar el modo Ask de Bob
+- ✅ Activar y usar el modo Ask de IBM Bob
 - ✅ Analizar la arquitectura de un proyecto
 - ✅ Hacer preguntas inteligentes sobre código
 - ✅ Generar documentación automática
-- ✅ Entender cómo Bob mantiene contexto
+- ✅ Entender cómo IBM Bob mantiene contexto
 
 ## 🤔 ¿Qué es Ask Mode?
 
-Ask Mode es el modo de Bob especializado en **análisis y comprensión de código**. A diferencia de otros asistentes de IA que solo responden preguntas, Bob en Ask Mode:
+Ask Mode es el modo de IBM Bob especializado en **análisis y comprensión de código**. A diferencia de otros asistentes de IA que solo responden preguntas, IBM Bob en Ask Mode:
 
 - 🔍 **Analiza múltiples archivos simultáneamente**
 - 🧠 **Mantiene contexto de toda la conversación**
@@ -68,21 +68,21 @@ Deberías ver:
 ### Paso 2: Activar Ask Mode
 
 1. **Abre el selector de modos:**
-   - Haz clic en el selector de modos de Bob ubicado en la parte superior derecha de la ventana
+   - Haz clic en el selector de modos de IBM Bob ubicado en la parte superior derecha de la ventana
 
 2. **Selecciona:** `❓ Ask Mode`
 
 ![Activar Ask Mode](../assets/lab1-activate-ask.png)
 
 3. **Verifica que estás en Ask Mode:**
-   - Mira la barra de estado en la parte inferior de la IDE de Bob
+   - Mira la barra de estado en la parte inferior de la IDE de IBM Bob
    - Deberías ver: `❓ Ask`
 
 ### Paso 3: Primera Pregunta - Análisis de Arquitectura
 
-Ahora vamos a pedirle a Bob que analice la arquitectura del proyecto.
+Ahora vamos a pedirle a IBM Bob que analice la arquitectura del proyecto.
 
-**Abre el chat de Bob:**
+**Abre el chat de IBM Bob:**
 - Mac: `Cmd + Shift + I`
 - Windows/Linux: `Ctrl + Shift + I`
 - O haz clic en el ícono de chat en la barra lateral
@@ -97,19 +97,19 @@ Explícame:
 3. ¿Cómo fluyen los datos entre capas?
 ```
 
-**🎯 Observa cómo Bob:**
+**🎯 Observa cómo IBM Bob:**
 - Lee automáticamente los archivos relevantes
 - Identifica el patrón MVC (Model-View-Controller)
 - Explica las relaciones entre componentes
 - Sugiere mejoras potenciales
 
-![Bob analizando arquitectura](../assets/lab1-architecture-analysis.png)
+![IBM Bob analizando arquitectura](../assets/lab1-architecture-analysis.png)
 
 ### Paso 4: Análisis Profundo de Código
 
 Ahora vamos a profundizar en un componente específico.
 
-**Pregunta a Bob:**
+**Pregunta a IBM Bob:**
 
 ```
 Analiza el archivo authController.js y explícame:
@@ -118,13 +118,13 @@ Analiza el archivo authController.js y explícame:
 3. ¿Cómo podría mejorarse el manejo de errores?
 ```
 
-**💡 Tip:** Bob puede leer hasta 5 archivos simultáneamente. Si necesitas contexto adicional, puedes decir: "Lee también User.js y api.js"
+**💡 Tip:** IBM Bob puede leer hasta 5 archivos simultáneamente. Si necesitas contexto adicional, puedes decir: "Lee también User.js y api.js"
 
 ### Paso 5: Generar Documentación
 
 Una de las capacidades más poderosas de Ask Mode es generar documentación.
 
-**Pregunta a Bob:**
+**Pregunta a IBM Bob:**
 
 ```
 Genera un README.md completo para este proyecto que incluya:
@@ -135,7 +135,7 @@ Genera un README.md completo para este proyecto que incluya:
 5. Diagrama de flujo de autenticación
 ```
 
-**🎯 Observa cómo Bob:**
+**🎯 Observa cómo IBM Bob:**
 - Crea documentación estructurada
 - Incluye ejemplos de código
 - Genera diagramas en Mermaid
@@ -145,7 +145,7 @@ Genera un README.md completo para este proyecto que incluya:
 
 ### Paso 6: Preguntas de Seguimiento
 
-Bob mantiene el contexto de toda la conversación. Prueba hacer preguntas de seguimiento:
+IBM Bob mantiene el contexto de toda la conversación. Prueba hacer preguntas de seguimiento:
 
 **Ejemplos:**
 
@@ -161,7 +161,7 @@ Bob mantiene el contexto de toda la conversación. Prueba hacer preguntas de seg
 ¿Cómo se manejan las sesiones de usuario?
 ```
 
-**💡 Nota:** Bob recordará todo lo que ha analizado en esta conversación.
+**💡 Nota:** IBM Bob recordará todo lo que ha analizado en esta conversación.
 
 ## 🎓 Ejercicio Desafío (Opcional)
 
@@ -192,21 +192,21 @@ llega al servidor hasta que se devuelve el token JWT.
 
 ## 🎉 Lo Que Acabas de Lograr
 
-En solo 8 minutos, usaste Bob para:
+En solo 8 minutos, usaste IBM Bob para:
 1. ✅ Analizar una aplicación completa sin leer código manualmente
 2. ✅ Identificar patrones arquitectónicos automáticamente
 3. ✅ Detectar problemas de seguridad potenciales
 4. ✅ Generar documentación profesional con diagramas
 
-**Tiempo estimado sin Bob:** 45-60 minutos
-**Tiempo con Bob:** 8 minutos
+**Tiempo estimado sin IBM Bob:** 45-60 minutos
+**Tiempo con IBM Bob:** 8 minutos
 **Ahorro:** ~85% de tiempo
 
 ---
 
 ## 💭 Reflexión: ¿Cómo Sería Esto en Otras Herramientas?
 
-Ahora que experimentaste Ask Mode de Bob, considera cómo harías esta misma tarea en otras herramientas:
+Ahora que experimentaste Ask Mode de IBM Bob, considera cómo harías esta misma tarea en otras herramientas:
 
 ### GitHub Copilot Chat
 **Lo que tendrías que hacer:**
@@ -234,19 +234,19 @@ Ahora que experimentaste Ask Mode de Bob, considera cómo harías esta misma tar
 - ❌ Sin modo especializado en análisis
 - ❌ No personalizable para tu flujo de trabajo
 
-**Tiempo estimado:** Similar a Bob, pero menos flexible
+**Tiempo estimado:** Similar a IBM Bob, pero menos flexible
 
 ---
 
-**La diferencia clave de Bob:** Modos especializados que optimizan cada tipo de tarea, no solo un chat genérico.
+**La diferencia clave de IBM Bob:** Modos especializados que optimizan cada tipo de tarea, no solo un chat genérico.
 
 ## 🎯 Puntos Clave para Recordar
 
 1. **Ask Mode es para análisis, no para edición:** Si necesitas modificar código, cambia a Code Mode
 2. **Lee múltiples archivos:** Aprovecha la capacidad de leer hasta 5 archivos simultáneamente
 3. **Sé específico:** Cuanto más específica sea tu pregunta, mejor será la respuesta
-4. **Usa el contexto:** Bob recuerda toda la conversación, aprovéchalo
-5. **Pide visualizaciones:** Bob puede generar diagramas Mermaid automáticamente
+4. **Usa el contexto:** IBM Bob recuerda toda la conversación, aprovéchalo
+5. **Pide visualizaciones:** IBM Bob puede generar diagramas Mermaid automáticamente
 
 ## 🔄 Próximos Pasos
 
@@ -254,20 +254,19 @@ Ahora que experimentaste Ask Mode de Bob, considera cómo harías esta misma tar
 
 **Continúa con:** [LAB 2: El Poder de los Modos](../lab-2-modos-existentes/README.md)
 
-En el siguiente laboratorio, aprenderás a usar los diferentes modos de Bob y cómo cambiar entre ellos según la tarea.
+En el siguiente laboratorio, aprenderás a usar los diferentes modos de IBM Bob y cómo cambiar entre ellos según la tarea.
 
 ## 📚 Recursos Adicionales
 
-- [Documentación de Ask Mode](https://bob.ibm.com/docs/modes/ask)
-- [Mejores Prácticas para Preguntas](https://bob.ibm.com/docs/best-practices/asking)
-- [Ejemplos de Diagramas Mermaid](https://bob.ibm.com/docs/examples/diagrams)
+- [Documentación Oficial de IBM Bob](https://bob.ibm.com/docs/ide)
 
 ## 💬 ¿Preguntas?
 
-Si tienes dudas sobre este laboratorio:
-- Pregúntale a Bob: "Explícame más sobre Ask Mode"
-- Consulta la [FAQ de Ask Mode](https://bob.ibm.com/docs/faq/ask-mode)
-- Únete a nuestro [Discord](https://discord.gg/bob-ai)
+¿Necesitas ayuda con este laboratorio? Contacta a nuestros expertos:
+
+- **Rodrigo Seguel:** [rseguel@cl.ibm.com](mailto:rseguel@cl.ibm.com)
+- **Pedro Kara:** [pkara@ibm.com](mailto:pkara@ibm.com)
+- **Luis Reyes:** [luisreyes@ibm.com](mailto:luisreyes@ibm.com)
 
 ---
 

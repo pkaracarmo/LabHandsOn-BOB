@@ -1,4 +1,4 @@
-# 🚀 LAB 4: Crea tu Propio Bob - Modo Personalizado
+# 🚀 LAB 4: Crea tu Propio IBM Bob - Modo Personalizado
 
 > **📖 IMPORTANTE:** Para una mejor experiencia de lectura, activa el **Markdown Preview**:
 > - Presiona `Cmd + Shift + V` (Mac) o `Ctrl + Shift + V` (Windows/Linux)
@@ -24,7 +24,7 @@ Al finalizar este laboratorio, serás capaz de:
 
 ### ¿Qué Vamos a Hacer?
 
-En este lab crearás tu primer modo personalizado de Bob. Piensa en ello como "entrenar" a Bob para ser un experto en algo específico.
+En este lab crearás tu primer modo personalizado de IBM Bob. Piensa en ello como "entrenar" a IBM Bob para ser un experto en algo específico.
 
 **Analogía:** Es como contratar un consultor especializado:
 - Un consultor genérico sabe un poco de todo
@@ -38,20 +38,20 @@ En este lab crearás tu primer modo personalizado de Bob. Piensa en ello como "e
 - ❌ No conoces YAML en profundidad
 - ❌ No sabes qué poner en cada sección
 
-**Bob te guiará paso a paso** y usaremos una plantilla lista para modificar.
+**IBM Bob te guiará paso a paso** y usaremos una plantilla lista para modificar.
 
 ### Resultado Final
 
 Al terminar este lab, tendrás:
 1. ✅ Un modo personalizado funcionando
 2. ✅ Entendimiento de cómo crear más modos
-3. ✅ Capacidad de adaptar Bob a tus necesidades específicas
+3. ✅ Capacidad de adaptar IBM Bob a tus necesidades específicas
 
 ---
 
 ## 🤔 ¿Qué son los Modos Personalizados?
 
-Los **modos personalizados** te permiten crear "versiones especializadas" de Bob para tareas específicas de tu organización.
+Los **modos personalizados** te permiten crear "versiones especializadas" de IBM Bob para tareas específicas de tu organización.
 
 ### 💡 Casos de Uso Reales
 
@@ -81,7 +81,7 @@ customModes:
       y CÓMO debe comportarse
     
     whenToUse: |                       # 6️⃣ Guía para cuándo usar (opcional)
-      Orientación para Bob sobre cuándo
+      Orientación para IBM Bob sobre cuándo
       este modo debe ser usado
     
     customInstructions: |              # 7️⃣ Instrucciones específicas (opcional)
@@ -137,10 +137,11 @@ customModes:
 **Ejemplo:**
 ```yaml
 roleDefinition: |
-  You are Bob, an expert at comparing the price and cost of
+  You are IBM Bob, an expert at comparing the price and cost of
   coding agents in the market.
   
   ## Core Principles
+  - IBM Bob Enterprise Plan: $20/user/month + $2.5 per million tokens
   - Always use current market data
   - Calculate cost per million tokens
   - Generate professional reports
@@ -149,7 +150,7 @@ roleDefinition: |
 **Piénsalo como:** Escribir una descripción de trabajo detallada para un empleado especializado.
 
 #### 6️⃣ **When to Use** (Opcional pero Recomendado)
-- **Propósito:** Guía para Bob (especialmente Orchestrator) sobre cuándo usar este modo
+- **Propósito:** Guía para IBM Bob (especialmente Orchestrator) sobre cuándo usar este modo
 - **Formato:** Texto multilínea
 - **Ejemplo:**
 ```yaml
@@ -204,11 +205,11 @@ customModes:
     scope: project
     
     roleDefinition: |
-      You are Bob, an expert at comparing the price and cost of
+      You are IBM Bob, an expert at comparing the price and cost of
       coding agents in the market.
       
       ## Core Principles
-      - Bob Enterprise Plan: $20/user/month + $2.5 per million tokens
+      - IBM Bob Enterprise Plan: $20/user/month + $2.5 per million tokens
       - Always use current market data
       - Calculate total cost of ownership (TCO)
       
@@ -236,7 +237,7 @@ customModes:
 
 ### 🧠 La Parte Más Importante: roleDefinition
 
-Esto es donde le dices a Bob:
+Esto es donde le dices a IBM Bob:
 - **Quién es:** "Eres un experto en comparación de precios"
 - **Qué sabe:** "Conoces los precios de todas las herramientas de IA"
 - **Cómo trabaja:** "Siempre buscas información actualizada"
@@ -278,7 +279,7 @@ name: Pricing Comparison Expert
 
 ```yaml
 roleDefinition: |
-  You are Bob, an expert at comparing the price and cost of 
+  You are IBM Bob, an expert at comparing the price and cost of 
   coding agents in the market...
 ```
 
@@ -293,7 +294,7 @@ roleDefinition: |
 ```yaml
 ## Core Principles
 
-- **Bob Enterprise Plan is priced in this way: 
+- **IBM Bob Enterprise Plan is priced in this way: 
   a user fee (20 per user per month) and then 
   consumption based on 2.5 dollars per million tokens.
 ```
@@ -331,9 +332,9 @@ groups:
 
 ### Paso 3: Importar el Modo Personalizado
 
-Ahora vamos a importar este modo en Bob usando la interfaz gráfica.
+Ahora vamos a importar este modo en IBM Bob usando la interfaz gráfica.
 
-**1. Abre la configuración de Bob:**
+**1. Abre la configuración de IBM Bob:**
 
 - Haz clic en el ícono de configuración (⚙️)
 ![Mode Settings](../assets/lab4-mode-settings.png)
@@ -357,7 +358,7 @@ Ahora vamos a importar este modo en Bob usando la interfaz gráfica.
 
 **4. Verifica la importación:**
 
-- Bob cargará automáticamente el modo desde el archivo YAML
+- IBM Bob cargará automáticamente el modo desde el archivo YAML
 - Deberías ver un mensaje de confirmación: "Mode imported successfully"
 - El nuevo modo aparecerá en la lista de modos disponibles
 
@@ -365,12 +366,12 @@ Ahora vamos a importar este modo en Bob usando la interfaz gráfica.
 
 **5. Confirma que el modo está disponible:**
 
-- Haz clic en el selector de modos de Bob ubicado en la parte superior derecha de la ventana
+- Haz clic en el selector de modos de IBM Bob ubicado en la parte superior derecha de la ventana
 - Deberías ver **"Pricing Comparison Expert"** en la lista de modos
 
 ![Mode Selector](../assets/lab4-mode-viewer.png)
 
-**💡 Nota:** No necesitas reiniciar Bob. El modo estará disponible inmediatamente después de importarlo.
+**💡 Nota:** No necesitas reiniciar IBM Bob. El modo estará disponible inmediatamente después de importarlo.
 
 ### Paso 4: Probar el Modo
 
@@ -378,11 +379,11 @@ Ahora vamos a usar nuestro modo personalizado.
 
 **1. Activa el modo:**
 
-Haz clic en el selector de modos de Bob ubicado en el chat lateral y selecciona **Pricing Comparison Expert**.
+Haz clic en el selector de modos de IBM Bob ubicado en el chat lateral y selecciona **Pricing Comparison Expert**.
 
 ![Mode Selector](../assets/lab4-mode-select.png)
 
-**2. Abre el chat de Bob y prueba:**
+**2. Abre el chat de IBM Bob y prueba:**
 
 ```
 Necesito crear una comparación de precios entre IBM Bob 
@@ -433,17 +434,17 @@ roleDefinition: |
   - **TCO Analysis**: Calculate Total Cost of Ownership over 3 years
 ```
 
-**Guarda y recarga Bob.**
+**Guarda y recarga IBM Bob.**
 
 ### Paso 6: Crear Tu Propio Modo
 
 Ahora es tu turno. Vamos a crear un modo completamente nuevo.
 
-volvamos a donde importaste el archivo `bob-custom-modes.yaml` y esta vez en vez de precionar el botopn de importar presionamos el boton de crear
+volvamos a donde importaste el archivo `bob-custom-modes.yaml` y esta vez en vez de presionar el botón de importar presionamos el botón de crear
 
 ![Mode Selector](../assets/lab4-create-models.png)
 
-deberaz llenjar este formlauri y presionar el boton de crear
+deberás llenar este formulario y presionar el botón de crear
 
 ![Mode Selector](../assets/lab4-form.png)
 
@@ -460,7 +461,7 @@ customModes:
   - slug: api-documentation-expert
     name: API Documentation Expert
     roleDefinition: |
-      You are Bob, an expert at analyzing REST APIs and 
+      You are IBM Bob, an expert at analyzing REST APIs and 
       generating comprehensive documentation.
       
       ## Core Principles
@@ -492,7 +493,7 @@ customModes:
 **Ejercicio:**
 1. Copia esta plantilla
 2. Personalízala según tus necesidades
-3. Instálala en Bob
+3. Instálala en IBM Bob
 4. Pruébala con la API del LAB 1
 
 ## 🆘 Solución de Problemas Comunes
@@ -500,7 +501,7 @@ customModes:
 ### Problema 1: "No veo mi modo en la lista"
 **Solución:**
 1. Verifica que el archivo YAML esté en la ubicación correcta
-2. Reinicia la IDE de Bob
+2. Reinicia la IDE de IBM Bob
 3. Verifica que no haya errores de sintaxis en el YAML
 
 ### Problema 2: "El modo no hace lo que espero"
@@ -513,7 +514,7 @@ customModes:
 **Solución:**
 1. Verifica la sección `groups`
 2. Agrega los permisos necesarios (read, edit, mcp, etc.)
-3. Reinicia la IDE de Bob después de cambiar permisos
+3. Reinicia la IDE de IBM Bob después de cambiar permisos
 
 ### Problema 4: "El YAML tiene errores"
 **Solución:**
@@ -532,12 +533,12 @@ customModes:
 ## 🎉 Lo Que Acabas de Lograr
 
 En solo 12 minutos, has:
-1. ✅ Creado tu primer modo personalizado de Bob
+1. ✅ Creado tu primer modo personalizado de IBM Bob
 2. ✅ Entendido la estructura de un modo (YAML)
 3. ✅ Configurado permisos y capacidades
 4. ✅ Probado el modo con casos reales
 
-**La diferencia clave de Bob:** Puedes crear expertos especializados para cualquier dominio, algo que ninguna otra herramienta permite.
+**La diferencia clave de IBM Bob:** Puedes crear expertos especializados para cualquier dominio, algo que ninguna otra herramienta permite.
 
 ## 🎓 Ejercicios Desafío
 
@@ -622,7 +623,7 @@ Una vez que hayas creado y probado tu modo personalizado, puedes exportarlo para
 
 ### Paso a Paso: Exportar un Modo
 
-**1. Abre la configuración de Bob:**
+**1. Abre la configuración de IBM Bob:**
 
 - Haz clic en el ícono de configuración (⚙️):
 
@@ -655,7 +656,7 @@ Una vez que hayas creado y probado tu modo personalizado, puedes exportarlo para
 
 - Navega a la ubicación donde guardaste el archivo
 - Abre el archivo `.yaml` para verificar que contiene toda la configuración del modo
-- El archivo estará listo para compartir o importar en otra instalación de Bob
+- El archivo estará listo para compartir o importar en otra instalación de IBM Bob
 
 ### 💡 Consejos para Exportar Modos
 
@@ -669,7 +670,7 @@ Una vez que hayas creado y probado tu modo personalizado, puedes exportarlo para
 - 📝 Incluye un README con instrucciones de uso
 - 📝 Documenta los requisitos (MCP tools necesarios, etc.)
 - 📝 Proporciona ejemplos de uso
-- 📝 Indica la versión de Bob compatible
+- 📝 Indica la versión de IBM Bob compatible
 
 **Ejemplo de estructura para compartir:**
 ```
@@ -693,25 +694,23 @@ Este ciclo te permite colaborar y mejorar continuamente los modos personalizados
 
 ## 🔄 Próximos Pasos
 
-¡Excelente trabajo! Ahora sabes cómo crear modos personalizados de Bob.
+¡Excelente trabajo! Ahora sabes cómo crear modos personalizados de IBM Bob.
 
-**Continúa con:** [LAB 5: Conecta Bob al Mundo - MCP con Tavily](../lab-5-mcp-tavily/README.md)
+**Continúa con:** [LAB 5: Conecta IBM Bob al Mundo - MCP con Tavily](../lab-5-mcp-tavily/README.md)
 
-En el siguiente laboratorio, aprenderás a integrar herramientas externas con Bob usando MCP.
+En el siguiente laboratorio, aprenderás a integrar herramientas externas con IBM Bob usando MCP.
 
 ## 📚 Recursos Adicionales
 
-- [Documentación de Custom Modes](https://bob.ibm.com/docs/custom-modes)
-- [Marketplace de Modos](https://bob.ibm.com/marketplace)
-- [Ejemplos de Modos](https://github.com/ibm/bob-custom-modes)
-- [YAML Schema Reference](https://bob.ibm.com/docs/mode-schema)
-- [Video Tutorial](https://bob.ibm.com/videos/custom-modes)
+- [Documentación Oficial de IBM Bob](https://bob.ibm.com/docs/ide)
 
 ## 💬 ¿Preguntas?
 
-- Pregúntale a Bob: "Explícame más sobre modos personalizados"
-- [FAQ de Custom Modes](https://bob.ibm.com/docs/faq/custom-modes)
-- [Discord - Canal #custom-modes](https://discord.gg/bob-ai)
+¿Necesitas ayuda con este laboratorio? Contacta a nuestros expertos:
+
+- **Rodrigo Seguel:** [rseguel@cl.ibm.com](mailto:rseguel@cl.ibm.com)
+- **Pedro Kara:** [pkara@ibm.com](mailto:pkara@ibm.com)
+- **Luis Reyes:** [luisreyes@ibm.com](mailto:luisreyes@ibm.com)
 
 ---
 
