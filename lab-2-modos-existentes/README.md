@@ -5,7 +5,7 @@
 > - O haz clic derecho en este archivo y selecciona "Open Preview"
 > - Esto te permitirá ver las imágenes, diagramas y formato correctamente
 
-![Modos Banner](../assets/lab2-modos.png)
+![Modos Banner](../assets/lab2_bob.png)
 
 **Duración:** 12 minutos  
 **Dificultad:** ⭐⭐ Intermedio  
