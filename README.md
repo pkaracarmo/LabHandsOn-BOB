@@ -87,17 +87,6 @@ Bienvenido al laboratorio práctico de **IBM Bob**, el asistente de IA que revol
 - Realizar búsquedas web en tiempo real desde IBM Bob
 - Combinar MCP con modos personalizados
 
-## 🏆 ¿Por Qué IBM Bob es Diferente?
-
-| Característica | IBM Bob | Cursor | GitHub Copilot | Claude Code |
-|----------------|-----|--------|----------------|-------------|
-| **Modos Especializados** | ✅ Múltiples modos | ❌ | ❌ | ❌ |
-| **Confirmación Paso a Paso** | ✅ Seguro | ⚠️ Limitado | ❌ | ⚠️ Limitado |
-| **Modos Personalizables** | ✅ YAML simple | ❌ | ❌ | ❌ |
-| **Integración MCP** | ✅ Nativa | ❌ | ❌ | ⚠️ Limitado |
-| **Análisis de Seguridad** | ✅ Integrado | ⚠️ Plugins | ⚠️ Plugins | ⚠️ Limitado |
-| **Control de Contexto** | ✅ Granular | ⚠️ Básico | ⚠️ Básico | ✅ Bueno |
-
 ## 💡 Casos de Uso Reales
 
 ### 🏢 Empresa de E-commerce
